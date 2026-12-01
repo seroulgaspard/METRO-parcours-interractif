@@ -99,12 +99,6 @@
 
   /* Images : agrandissement au clic ; une image manquante est remplacée par un visuel neutre */
   window.metroImgFail = function (img) {
-    const next = (img.dataset.fallback || "").split("|").filter(Boolean);
-    if (next.length) {
-      img.dataset.fallback = next.slice(1).join("|");
-      img.src = next[0];
-      return;
-    }
     const ph = document.createElement("div");
     ph.className = "ph " + (img.className || "");
     ph.setAttribute("role", "img");
@@ -251,29 +245,24 @@
     return "";
   }
   const hasModule = (f) => f.contenu.some((b) => b && b.t === "mod");
-  /* Image de carte : photo commerciale locale, puis la même photo en ligne, puis l'illustration de la fiche */
-  function cardImg(item, alt) {
-    const c = item.cardImage;
-    if (!c) return img(item.detailImage, alt, "card__img");
-    const chain = [c.url, item.detailImage].filter(Boolean).join("|");
-    return `<img src="${esc(c.src || c.url)}" alt="${esc(c.alt || strip(alt))}" class="card__img" loading="lazy" decoding="async" data-fallback="${esc(chain)}" onerror="metroImgFail(this)">`;
-  }
   function card(f) {
+    const r = getRayon(f.rayon);
     return `<article class="card${has("read", f.ref) ? " is-read" : ""}" data-ref="${f.ref}">
       <div class="card__media">
-        <a href="#/produit/${f.ref}" tabindex="-1" aria-hidden="true">${cardImg(f, f.titre)}</a>
+        <a href="#/produit/${f.ref}" tabindex="-1" aria-hidden="true">${img(f.image, f.titre)}</a>
+        <span class="card__ref">Réf. ${f.ref}</span>
+        ${hasModule(f) ? `<span class="card__tag">Interactif</span>` : ""}
         ${statusBadge(f)}
         ${favBtn(f, "card__fav")}
       </div>
       <div class="card__body">
+        <p class="card__rayon">Rayon ${r.id} · ${esc(r.nom)}</p>
         <h3 class="card__title"><a href="#/produit/${f.ref}">${esc(f.titre)}</a></h3>
         <p class="card__desc">${f.description}</p>
-        <div class="card__foot">
-          ${priceTag(f)}
-          <div class="card__actions">
-            <a class="btn btn--outline" href="#/produit/${f.ref}">Découvrir le produit</a>
-            ${cartBtn(f)}
-          </div>
+        ${priceTag(f)}
+        <div class="card__actions">
+          <a class="btn btn--outline" href="#/produit/${f.ref}">Découvrir le produit</a>
+          ${cartBtn(f)}
         </div>
       </div>
     </article>`;
@@ -895,7 +884,7 @@
         <div class="container">
           <div class="section__head"><h2>Nos quatre rayons stratégiques</h2><a href="#/catalogue">Toutes les références ›</a></div>
           <div class="rayons">${D.rayons.map((r) => `<a class="rayon-card" href="#/rayon/${r.id}">
-              <div class="rayon-card__media">${cardImg(r, "Rayon " + r.nom)}</div>
+              <div class="rayon-card__media">${img(r.image, "Panneau du rayon " + r.nom)}</div>
               <div class="rayon-card__body"><span class="rayon-card__num"><span data-icon="${r.icone}"></span>Rayon ${r.id} · Partie ${r.id}</span>
                 <h3>${esc(r.nom)}</h3><p class="rayon-card__theme">${esc(r.theme)}</p><p>${esc(r.partie)} · ${fichesOf(r.id).length} références</p></div></a>`).join("")}
           </div>
@@ -942,7 +931,7 @@
             <div class="bar bar--light" role="progressbar" aria-valuenow="${read}" aria-valuemin="0" aria-valuemax="${fs.length}" aria-label="Fiches lues dans ce rayon"><span style="width:${(read / fs.length) * 100}%"></span></div>
             <small>${read}/${fs.length} fiches lues dans ce rayon</small>
           </div>
-          <div class="rayon-banner__sign">${cardImg(r, "Rayon " + r.nom)}</div>
+          <div class="rayon-banner__sign">${img(r.image, "Panneau du rayon " + r.nom)}</div>
         </div>
       </section>
       <div class="container section">
@@ -994,7 +983,7 @@
       <div class="container section product-page">
         <nav class="crumbs" aria-label="Fil d'Ariane"><a href="#/">Accueil</a> <span>›</span> <a href="#/rayon/${r.id}">Rayon ${r.id} – ${esc(r.nom)}</a> <span>›</span> Réf. ${f.ref}</nav>
         <div class="product">
-          <div class="product__media">${img(f.detailImage, f.titre, "", true, f.titre)}${hasModule(f) ? `<span class="card__tag">Module interactif</span>` : ""}
+          <div class="product__media">${img(f.image, f.titre, "", true, f.titre)}${hasModule(f) ? `<span class="card__tag">Module interactif</span>` : ""}
             <p class="product__credit">${esc(f.credit || "")}</p></div>
           <div class="product__info">
             <p class="product__ref"><span class="product__shelf">Rayon ${r.id} – ${esc(r.nom)}</span> Réf. ${f.ref}</p>
@@ -1041,7 +1030,7 @@
       <div class="container section cart">
         <div class="cart__list">
           ${list.length ? `<div class="cart__th"><span>Article</span><span>Temps</span><span></span></div>` + list.map((f) => `<div class="cart__row">
-              <a href="#/produit/${f.ref}" class="cart__thumb" tabindex="-1" aria-hidden="true">${cardImg(f, f.titre)}</a>
+              <a href="#/produit/${f.ref}" class="cart__thumb" tabindex="-1" aria-hidden="true">${img(f.image, f.titre)}</a>
               <div class="cart__info"><span class="cart__ref">Réf. ${f.ref} · Rayon ${f.rayon}${has("read", f.ref) ? " · <b>lue</b>" : ""}</span>
                 <a href="#/produit/${f.ref}">${esc(f.titre)}</a><small>${esc(getRayon(f.rayon).nom)}</small></div>
               <div class="cart__time">${readingTime(f)} min</div>

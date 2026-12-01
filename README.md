@@ -13,11 +13,8 @@ style.css               design METRO, responsive, impression
 script.js               navigation, modules interactifs, panier, favoris, progression
 data.js                 tout le contenu du rapport (texte intégral, 33 fiches)
 sources.json            crédits et licences de toutes les images
-telecharger-photos.ps1  télécharge les 37 photos des cartes dans images/cartes/ (Windows)
-telecharger-photos.sh   même chose pour macOS / Linux
 .nojekyll               désactive Jekyll sur GitHub Pages
 documents/METRO_Catalogue_Marque.pdf
-images/cartes/          photos commerciales des cartes (créé par telecharger-photos.ps1)
 images/site/            bannière d'accueil, enseignes des rayons
 images/partie-1 … partie-4/   visuels des fiches
 ```
@@ -44,14 +41,7 @@ Tout le texte est dans `data.js`, objet `SITE_DATA` :
 - `meta` : titre, auteur, formation, chemin du PDF ;
 - `introduction`, `conclusion`, `bibliographie`, `remerciement` ;
 - `rayons` : les 4 parties et leur introduction ;
-- `fiches` : les 33 fiches. Chaque fiche a `ref`, `rayon`, `titre`, `description`, `cardImage`, `detailImage`, `contenu` et `sources`.
-
-Deux types d'images :
-
-- `cardImage` : photographie commerciale affichée dans le catalogue (cartes, rayons de l'accueil, bannière de rayon, panier). Champs : `src` (fichier local dans `images/cartes/`), `url` (même photo sur Unsplash), `alt`, `credit`, `page`.
-- `detailImage` : illustration académique affichée en haut de la fiche détaillée (schéma, infographie, prisme…).
-
-Ordre d'affichage d'une carte : le fichier local `src`, sinon la photo en ligne `url`, sinon l'illustration `detailImage`.
+- `fiches` : les 33 fiches. Chaque fiche a `ref`, `rayon`, `titre`, `description`, `image`, `contenu` et `sources`.
 
 Le champ `contenu` est une liste de blocs :
 
@@ -70,14 +60,6 @@ Le champ `contenu` est une liste de blocs :
 Chaque module interactif a aussi une version texte complète (bouton « Afficher tout le contenu en texte »), utilisée pour l'impression et la page « Rapport complet ».
 
 ## Images
-
-### Photos des cartes (catalogue)
-
-Les 37 photos (33 fiches + 4 rayons) viennent d'Unsplash, sous Licence Unsplash (réutilisation gratuite, y compris commerciale, sans autorisation). Les auteurs sont crédités dans `sources.json` et sur la page « Service client ».
-Pour les intégrer au dépôt : lancer `telecharger-photos.ps1` (clic droit > Exécuter avec PowerShell) dans le dossier du site, puis envoyer le dossier `images/cartes/` sur GitHub. Sans ce dossier, le site charge les mêmes photos directement depuis Unsplash.
-Ces photos illustrent l'univers d'un magasin de gros ; elles ne montrent ni des produits ni des halles METRO.
-
-### Illustrations des fiches
 
 Convention de nommage : `images/partie-N/N-M_description.jpg` (par exemple `images/partie-2/2-4_couverture.jpg`).
 Pour remplacer un visuel, garder le même nom de fichier, ou changer le champ `image` de la fiche dans `data.js`. Si une image est introuvable, le site affiche un visuel neutre METRO au lieu d'un bloc vide.
