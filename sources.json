@@ -394,6 +394,413 @@
       "lien": "",
       "licence": "Libre d'utilisation dans le cadre du projet",
       "attribution": "Aucune"
+    },
+    {
+      "fichier": "images/cartes/1-1_pommes-rouges.jpg",
+      "section": "Carte catalogue 1.1",
+      "auteur": "Matheus Cenali",
+      "source": "Unsplash – https://unsplash.com/photos/bunch-of-red-apples-wXuzS9xR49M",
+      "lien": "https://images.unsplash.com/photo-1560806887-1e4cd0b6cbd6?w=800&h=600&fit=crop&q=75&fm=jpg",
+      "licence": "Licence Unsplash (usage gratuit, commercial et non commercial, sans autorisation ; attribution non obligatoire mais indiquée)",
+      "attribution": "Photo : Matheus Cenali / Unsplash",
+      "description": "Pommes rouges en vrac",
+      "statut": "Sélectionnée et licence vérifiée sur la page Unsplash. Non téléchargée par Claude (accès bloqué) : le site affiche la photo depuis images.unsplash.com tant que le fichier local n'existe pas. Lancer telecharger-photos.ps1 pour l'intégrer dans images/cartes/."
+    },
+    {
+      "fichier": "images/cartes/1-2_etal-legumes.jpg",
+      "section": "Carte catalogue 1.2",
+      "auteur": "Thomas Le",
+      "source": "Unsplash – https://unsplash.com/photos/vegetable-stand-photo-pRJhn4MbsMM",
+      "lien": "https://images.unsplash.com/photo-1550989460-0adf9ea622e2?w=800&h=600&fit=crop&q=75&fm=jpg",
+      "licence": "Licence Unsplash (usage gratuit, commercial et non commercial, sans autorisation ; attribution non obligatoire mais indiquée)",
+      "attribution": "Photo : Thomas Le / Unsplash",
+      "description": "Étal de légumes frais",
+      "statut": "Sélectionnée et licence vérifiée sur la page Unsplash. Non téléchargée par Claude (accès bloqué) : le site affiche la photo depuis images.unsplash.com tant que le fichier local n'existe pas. Lancer telecharger-photos.ps1 pour l'intégrer dans images/cartes/."
+    },
+    {
+      "fichier": "images/cartes/1-3_tomates.jpg",
+      "section": "Carte catalogue 1.3",
+      "auteur": "Lars Blankers",
+      "source": "Unsplash – https://unsplash.com/photos/top-view-of-tomatoes-6Z7Ss9jlEL0",
+      "lien": "https://images.unsplash.com/photo-1518977822534-7049a61ee0c2?w=800&h=600&fit=crop&q=75&fm=jpg",
+      "licence": "Licence Unsplash (usage gratuit, commercial et non commercial, sans autorisation ; attribution non obligatoire mais indiquée)",
+      "attribution": "Photo : Lars Blankers / Unsplash",
+      "description": "Tomates fraîches vues de dessus",
+      "statut": "Sélectionnée et licence vérifiée sur la page Unsplash. Non téléchargée par Claude (accès bloqué) : le site affiche la photo depuis images.unsplash.com tant que le fichier local n'existe pas. Lancer telecharger-photos.ps1 pour l'intégrer dans images/cartes/."
+    },
+    {
+      "fichier": "images/cartes/1-4_carottes.jpg",
+      "section": "Carte catalogue 1.4",
+      "auteur": "Irina",
+      "source": "Unsplash – https://unsplash.com/photos/orange-carrots-lot-WZbJPdz42VM",
+      "lien": "https://images.unsplash.com/photo-1556934776-9ce92a5ce665?w=800&h=600&fit=crop&q=75&fm=jpg",
+      "licence": "Licence Unsplash (usage gratuit, commercial et non commercial, sans autorisation ; attribution non obligatoire mais indiquée)",
+      "attribution": "Photo : Irina / Unsplash",
+      "description": "Carottes fraîches",
+      "statut": "Sélectionnée et licence vérifiée sur la page Unsplash. Non téléchargée par Claude (accès bloqué) : le site affiche la photo depuis images.unsplash.com tant que le fichier local n'existe pas. Lancer telecharger-photos.ps1 pour l'intégrer dans images/cartes/."
+    },
+    {
+      "fichier": "images/cartes/1-5_oranges.jpg",
+      "section": "Carte catalogue 1.5",
+      "auteur": "Eugene Golovesov",
+      "source": "Unsplash – https://unsplash.com/photos/a-pile-of-oranges-sitting-next-to-each-other-VEQu7a2yN6E",
+      "lien": "https://images.unsplash.com/photo-1648989976792-5a58bdd3ad05?w=800&h=600&fit=crop&q=75&fm=jpg",
+      "licence": "Licence Unsplash (usage gratuit, commercial et non commercial, sans autorisation ; attribution non obligatoire mais indiquée)",
+      "attribution": "Photo : Eugene Golovesov / Unsplash",
+      "description": "Pile d'oranges",
+      "statut": "Sélectionnée et licence vérifiée sur la page Unsplash. Non téléchargée par Claude (accès bloqué) : le site affiche la photo depuis images.unsplash.com tant que le fichier local n'existe pas. Lancer telecharger-photos.ps1 pour l'intégrer dans images/cartes/."
+    },
+    {
+      "fichier": "images/cartes/1-6_citrons.jpg",
+      "section": "Carte catalogue 1.6",
+      "auteur": "Ernest Porzi",
+      "source": "Unsplash – https://unsplash.com/photos/bunch-of-yellow-lemon-Z-Y6I45f9kQ",
+      "lien": "https://images.unsplash.com/photo-1432457990754-c8b5f21448de?w=800&h=600&fit=crop&q=75&fm=jpg",
+      "licence": "Licence Unsplash (usage gratuit, commercial et non commercial, sans autorisation ; attribution non obligatoire mais indiquée)",
+      "attribution": "Photo : Ernest Porzi / Unsplash",
+      "description": "Citrons jaunes",
+      "statut": "Sélectionnée et licence vérifiée sur la page Unsplash. Non téléchargée par Claude (accès bloqué) : le site affiche la photo depuis images.unsplash.com tant que le fichier local n'existe pas. Lancer telecharger-photos.ps1 pour l'intégrer dans images/cartes/."
+    },
+    {
+      "fichier": "images/cartes/1-7_legumes-verts.jpg",
+      "section": "Carte catalogue 1.7",
+      "auteur": "nrd",
+      "source": "Unsplash – https://unsplash.com/photos/bunch-of-vegetables-D6Tu_L3chLE",
+      "lien": "https://images.unsplash.com/photo-1542838132-92c53300491e?w=800&h=600&fit=crop&q=75&fm=jpg",
+      "licence": "Licence Unsplash (usage gratuit, commercial et non commercial, sans autorisation ; attribution non obligatoire mais indiquée)",
+      "attribution": "Photo : nrd / Unsplash",
+      "description": "Légumes verts et salades",
+      "statut": "Sélectionnée et licence vérifiée sur la page Unsplash. Non téléchargée par Claude (accès bloqué) : le site affiche la photo depuis images.unsplash.com tant que le fichier local n'existe pas. Lancer telecharger-photos.ps1 pour l'intégrer dans images/cartes/."
+    },
+    {
+      "fichier": "images/cartes/1-8_poivrons.jpg",
+      "section": "Carte catalogue 1.8",
+      "auteur": "Judith Chambers",
+      "source": "Unsplash – https://unsplash.com/photos/rows-of-colorful-bell-peppers-in-yellow-orange-and-red-ICg9zFfjlwE",
+      "lien": "https://images.unsplash.com/photo-1774712471470-5aa92dfc94ae?w=800&h=600&fit=crop&q=75&fm=jpg",
+      "licence": "Licence Unsplash (usage gratuit, commercial et non commercial, sans autorisation ; attribution non obligatoire mais indiquée)",
+      "attribution": "Photo : Judith Chambers / Unsplash",
+      "description": "Rangées de poivrons jaunes, orange et rouges",
+      "statut": "Sélectionnée et licence vérifiée sur la page Unsplash. Non téléchargée par Claude (accès bloqué) : le site affiche la photo depuis images.unsplash.com tant que le fichier local n'existe pas. Lancer telecharger-photos.ps1 pour l'intégrer dans images/cartes/."
+    },
+    {
+      "fichier": "images/cartes/1-9_fruits-marche.jpg",
+      "section": "Carte catalogue 1.9",
+      "auteur": "Jacopo Maiarelli",
+      "source": "Unsplash – https://unsplash.com/photos/assorted-fruits-at-the-market--gOUx23DNks",
+      "lien": "https://images.unsplash.com/photo-1488459716781-31db52582fe9?w=800&h=600&fit=crop&q=75&fm=jpg",
+      "licence": "Licence Unsplash (usage gratuit, commercial et non commercial, sans autorisation ; attribution non obligatoire mais indiquée)",
+      "attribution": "Photo : Jacopo Maiarelli / Unsplash",
+      "description": "Fruits variés sur un marché",
+      "statut": "Sélectionnée et licence vérifiée sur la page Unsplash. Non téléchargée par Claude (accès bloqué) : le site affiche la photo depuis images.unsplash.com tant que le fichier local n'existe pas. Lancer telecharger-photos.ps1 pour l'intégrer dans images/cartes/."
+    },
+    {
+      "fichier": "images/cartes/2-1_pates.jpg",
+      "section": "Carte catalogue 2.1",
+      "auteur": "Heather Gill",
+      "source": "Unsplash – https://unsplash.com/photos/uncooked-three-pastas-SJ7uORconic",
+      "lien": "https://images.unsplash.com/photo-1551462147-ff29053bfc14?w=800&h=600&fit=crop&q=75&fm=jpg",
+      "licence": "Licence Unsplash (usage gratuit, commercial et non commercial, sans autorisation ; attribution non obligatoire mais indiquée)",
+      "attribution": "Photo : Heather Gill / Unsplash",
+      "description": "Pâtes sèches de trois formes",
+      "statut": "Sélectionnée et licence vérifiée sur la page Unsplash. Non téléchargée par Claude (accès bloqué) : le site affiche la photo depuis images.unsplash.com tant que le fichier local n'existe pas. Lancer telecharger-photos.ps1 pour l'intégrer dans images/cartes/."
+    },
+    {
+      "fichier": "images/cartes/2-2_riz.jpg",
+      "section": "Carte catalogue 2.2",
+      "auteur": "Pierre Bamin",
+      "source": "Unsplash – https://unsplash.com/photos/raw-white-rice-grains-background--LdilhDx3sk",
+      "lien": "https://images.unsplash.com/photo-1586201375761-83865001e31c?w=800&h=600&fit=crop&q=75&fm=jpg",
+      "licence": "Licence Unsplash (usage gratuit, commercial et non commercial, sans autorisation ; attribution non obligatoire mais indiquée)",
+      "attribution": "Photo : Pierre Bamin / Unsplash",
+      "description": "Grains de riz blanc",
+      "statut": "Sélectionnée et licence vérifiée sur la page Unsplash. Non téléchargée par Claude (accès bloqué) : le site affiche la photo depuis images.unsplash.com tant que le fichier local n'existe pas. Lancer telecharger-photos.ps1 pour l'intégrer dans images/cartes/."
+    },
+    {
+      "fichier": "images/cartes/2-3_bocaux-sauce.jpg",
+      "section": "Carte catalogue 2.3",
+      "auteur": "Anshu A",
+      "source": "Unsplash – https://unsplash.com/photos/three-clear-glass-jars-on-brown-wooden-table-mVUs_adTiX8",
+      "lien": "https://images.unsplash.com/photo-1598103466091-d1e35f5822c7?w=800&h=600&fit=crop&q=75&fm=jpg&crop=bottom",
+      "licence": "Licence Unsplash (usage gratuit, commercial et non commercial, sans autorisation ; attribution non obligatoire mais indiquée)",
+      "attribution": "Photo : Anshu A / Unsplash",
+      "description": "Bocaux de sauce tomate",
+      "statut": "Sélectionnée et licence vérifiée sur la page Unsplash. Non téléchargée par Claude (accès bloqué) : le site affiche la photo depuis images.unsplash.com tant que le fichier local n'existe pas. Lancer telecharger-photos.ps1 pour l'intégrer dans images/cartes/."
+    },
+    {
+      "fichier": "images/cartes/2-4_huile.jpg",
+      "section": "Carte catalogue 2.4",
+      "auteur": "Roberta Sorge",
+      "source": "Unsplash – https://unsplash.com/photos/clear-glass-cruet-bottle-uOBApnN_K7w",
+      "lien": "https://images.unsplash.com/photo-1474979266404-7eaacbcd87c5?w=800&h=600&fit=crop&q=75&fm=jpg",
+      "licence": "Licence Unsplash (usage gratuit, commercial et non commercial, sans autorisation ; attribution non obligatoire mais indiquée)",
+      "attribution": "Photo : Roberta Sorge / Unsplash",
+      "description": "Huile en burette de verre",
+      "statut": "Sélectionnée et licence vérifiée sur la page Unsplash. Non téléchargée par Claude (accès bloqué) : le site affiche la photo depuis images.unsplash.com tant que le fichier local n'existe pas. Lancer telecharger-photos.ps1 pour l'intégrer dans images/cartes/."
+    },
+    {
+      "fichier": "images/cartes/2-5_sauce-tomate.jpg",
+      "section": "Carte catalogue 2.5",
+      "auteur": "stephan de MARANTHI",
+      "source": "Unsplash – https://unsplash.com/photos/tomato-sauce-being-stirred-with-a-wooden-spoon-GDn4iLAJijo",
+      "lien": "https://images.unsplash.com/photo-1752627559682-9b7f0f0ded4e?w=800&h=600&fit=crop&q=75&fm=jpg",
+      "licence": "Licence Unsplash (usage gratuit, commercial et non commercial, sans autorisation ; attribution non obligatoire mais indiquée)",
+      "attribution": "Photo : stephan de MARANTHI / Unsplash",
+      "description": "Sauce tomate en préparation",
+      "statut": "Sélectionnée et licence vérifiée sur la page Unsplash. Non téléchargée par Claude (accès bloqué) : le site affiche la photo depuis images.unsplash.com tant que le fichier local n'existe pas. Lancer telecharger-photos.ps1 pour l'intégrer dans images/cartes/."
+    },
+    {
+      "fichier": "images/cartes/2-6_epices.jpg",
+      "section": "Carte catalogue 2.6",
+      "auteur": "Ratul Ghosh",
+      "source": "Unsplash – https://unsplash.com/photos/a-variety-of-spices-on-a-white-table-NPrWYa69Mz0",
+      "lien": "https://images.unsplash.com/photo-1596040033229-a9821ebd058d?w=800&h=600&fit=crop&q=75&fm=jpg",
+      "licence": "Licence Unsplash (usage gratuit, commercial et non commercial, sans autorisation ; attribution non obligatoire mais indiquée)",
+      "attribution": "Photo : Ratul Ghosh / Unsplash",
+      "description": "Épices variées",
+      "statut": "Sélectionnée et licence vérifiée sur la page Unsplash. Non téléchargée par Claude (accès bloqué) : le site affiche la photo depuis images.unsplash.com tant que le fichier local n'existe pas. Lancer telecharger-photos.ps1 pour l'intégrer dans images/cartes/."
+    },
+    {
+      "fichier": "images/cartes/2-7_farine.jpg",
+      "section": "Carte catalogue 2.7",
+      "auteur": "Mae Mu",
+      "source": "Unsplash – https://unsplash.com/photos/person-pouring-flour-on-table-beside-eggs-and-whisk-rgRbqFweGF0",
+      "lien": "https://images.unsplash.com/photo-1549590143-d5855148a9d5?w=800&h=600&fit=crop&q=75&fm=jpg",
+      "licence": "Licence Unsplash (usage gratuit, commercial et non commercial, sans autorisation ; attribution non obligatoire mais indiquée)",
+      "attribution": "Photo : Mae Mu / Unsplash",
+      "description": "Farine, œufs et fouet",
+      "statut": "Sélectionnée et licence vérifiée sur la page Unsplash. Non téléchargée par Claude (accès bloqué) : le site affiche la photo depuis images.unsplash.com tant que le fichier local n'existe pas. Lancer telecharger-photos.ps1 pour l'intégrer dans images/cartes/."
+    },
+    {
+      "fichier": "images/cartes/2-8_cannelle-epices.jpg",
+      "section": "Carte catalogue 2.8",
+      "auteur": "Marion Botella",
+      "source": "Unsplash – https://unsplash.com/photos/cinnamon-sticks-and-assorted-culinary-spices-uaHShoIDGeo",
+      "lien": "https://images.unsplash.com/photo-1581600140682-d4e68c8cde32?w=800&h=600&fit=crop&q=75&fm=jpg",
+      "licence": "Licence Unsplash (usage gratuit, commercial et non commercial, sans autorisation ; attribution non obligatoire mais indiquée)",
+      "attribution": "Photo : Marion Botella / Unsplash",
+      "description": "Cannelle, anis étoilé et épices",
+      "statut": "Sélectionnée et licence vérifiée sur la page Unsplash. Non téléchargée par Claude (accès bloqué) : le site affiche la photo depuis images.unsplash.com tant que le fichier local n'existe pas. Lancer telecharger-photos.ps1 pour l'intégrer dans images/cartes/."
+    },
+    {
+      "fichier": "images/cartes/2-9_bocaux.jpg",
+      "section": "Carte catalogue 2.9",
+      "auteur": "Ray Shrewsberry",
+      "source": "Unsplash – https://unsplash.com/photos/a-wooden-shelf-filled-with-lots-of-jars-of-food-bhni1zsPiio",
+      "lien": "https://images.unsplash.com/photo-1640348784724-93f7b14d8047?w=800&h=600&fit=crop&q=75&fm=jpg",
+      "licence": "Licence Unsplash (usage gratuit, commercial et non commercial, sans autorisation ; attribution non obligatoire mais indiquée)",
+      "attribution": "Photo : Ray Shrewsberry / Unsplash",
+      "description": "Étagère de bocaux",
+      "statut": "Sélectionnée et licence vérifiée sur la page Unsplash. Non téléchargée par Claude (accès bloqué) : le site affiche la photo depuis images.unsplash.com tant que le fichier local n'existe pas. Lancer telecharger-photos.ps1 pour l'intégrer dans images/cartes/."
+    },
+    {
+      "fichier": "images/cartes/2-10_entrepot.jpg",
+      "section": "Carte catalogue 2.10",
+      "auteur": "ADAIR DOS SANTOS",
+      "source": "Unsplash – https://unsplash.com/photos/a-large-warehouse-interior-filled-with-shelves-of-packaged-goods-NDPnodOfTOI",
+      "lien": "https://images.unsplash.com/photo-1785332976732-df01aa7b2fc2?w=800&h=600&fit=crop&q=75&fm=jpg",
+      "licence": "Licence Unsplash (usage gratuit, commercial et non commercial, sans autorisation ; attribution non obligatoire mais indiquée)",
+      "attribution": "Photo : ADAIR DOS SANTOS / Unsplash",
+      "description": "Entrepôt de produits emballés",
+      "statut": "Sélectionnée et licence vérifiée sur la page Unsplash. Non téléchargée par Claude (accès bloqué) : le site affiche la photo depuis images.unsplash.com tant que le fichier local n'existe pas. Lancer telecharger-photos.ps1 pour l'intégrer dans images/cartes/."
+    },
+    {
+      "fichier": "images/cartes/2-11_fruits-secs.jpg",
+      "section": "Carte catalogue 2.11",
+      "auteur": "Lothar Boris Piltz",
+      "source": "Unsplash – https://unsplash.com/photos/a-vibrant-display-of-various-dried-fruits-teas-and-spices-yU_L8HwlBeY",
+      "lien": "https://images.unsplash.com/photo-1784741924166-af7f9f220afc?w=800&h=600&fit=crop&q=75&fm=jpg",
+      "licence": "Licence Unsplash (usage gratuit, commercial et non commercial, sans autorisation ; attribution non obligatoire mais indiquée)",
+      "attribution": "Photo : Lothar Boris Piltz / Unsplash",
+      "description": "Fruits secs, thés et épices",
+      "statut": "Sélectionnée et licence vérifiée sur la page Unsplash. Non téléchargée par Claude (accès bloqué) : le site affiche la photo depuis images.unsplash.com tant que le fichier local n'existe pas. Lancer telecharger-photos.ps1 pour l'intégrer dans images/cartes/."
+    },
+    {
+      "fichier": "images/cartes/3-1_boucherie.jpg",
+      "section": "Carte catalogue 3.1",
+      "auteur": "Josie Keam",
+      "source": "Unsplash – https://unsplash.com/photos/raw-meat-on-display-counter-IwVzbH0N0Ds",
+      "lien": "https://images.unsplash.com/photo-1584048603508-4b31894439a9?w=800&h=600&fit=crop&q=75&fm=jpg",
+      "licence": "Licence Unsplash (usage gratuit, commercial et non commercial, sans autorisation ; attribution non obligatoire mais indiquée)",
+      "attribution": "Photo : Josie Keam / Unsplash",
+      "description": "Viandes en vitrine",
+      "statut": "Sélectionnée et licence vérifiée sur la page Unsplash. Non téléchargée par Claude (accès bloqué) : le site affiche la photo depuis images.unsplash.com tant que le fichier local n'existe pas. Lancer telecharger-photos.ps1 pour l'intégrer dans images/cartes/."
+    },
+    {
+      "fichier": "images/cartes/3-2_poissons.jpg",
+      "section": "Carte catalogue 3.2",
+      "auteur": "Duangphorn Wiriya",
+      "source": "Unsplash – https://unsplash.com/photos/edible-fish-on-crate-lot-vJzsb8W2lhQ",
+      "lien": "https://images.unsplash.com/photo-1507991426709-5bbee2c6a189?w=800&h=600&fit=crop&q=75&fm=jpg",
+      "licence": "Licence Unsplash (usage gratuit, commercial et non commercial, sans autorisation ; attribution non obligatoire mais indiquée)",
+      "attribution": "Photo : Duangphorn Wiriya / Unsplash",
+      "description": "Poissons frais en caisse",
+      "statut": "Sélectionnée et licence vérifiée sur la page Unsplash. Non téléchargée par Claude (accès bloqué) : le site affiche la photo depuis images.unsplash.com tant que le fichier local n'existe pas. Lancer telecharger-photos.ps1 pour l'intégrer dans images/cartes/."
+    },
+    {
+      "fichier": "images/cartes/3-3_dressage.jpg",
+      "section": "Carte catalogue 3.3",
+      "auteur": "Alfonso Betancourt",
+      "source": "Unsplash – https://unsplash.com/photos/chef-carefully-plating-a-gourmet-dish-with-tweezers-q4nWGwVM2Vk",
+      "lien": "https://images.unsplash.com/photo-1775513153018-0c7ac7899751?w=800&h=600&fit=crop&q=75&fm=jpg",
+      "licence": "Licence Unsplash (usage gratuit, commercial et non commercial, sans autorisation ; attribution non obligatoire mais indiquée)",
+      "attribution": "Photo : Alfonso Betancourt / Unsplash",
+      "description": "Chef dressant une assiette gastronomique",
+      "statut": "Sélectionnée et licence vérifiée sur la page Unsplash. Non téléchargée par Claude (accès bloqué) : le site affiche la photo depuis images.unsplash.com tant que le fichier local n'existe pas. Lancer telecharger-photos.ps1 pour l'intégrer dans images/cartes/."
+    },
+    {
+      "fichier": "images/cartes/3-4_sauce-viande.jpg",
+      "section": "Carte catalogue 3.4",
+      "auteur": "Urban Gyllström",
+      "source": "Unsplash – https://unsplash.com/photos/chef-pouring-sauce-over-plated-steak-MaWMfm-HCqQ",
+      "lien": "https://images.unsplash.com/photo-1663530761401-15eefb544889?w=800&h=600&fit=crop&q=75&fm=jpg",
+      "licence": "Licence Unsplash (usage gratuit, commercial et non commercial, sans autorisation ; attribution non obligatoire mais indiquée)",
+      "attribution": "Photo : Urban Gyllström / Unsplash",
+      "description": "Chef nappant une pièce de viande",
+      "statut": "Sélectionnée et licence vérifiée sur la page Unsplash. Non téléchargée par Claude (accès bloqué) : le site affiche la photo depuis images.unsplash.com tant que le fichier local n'existe pas. Lancer telecharger-photos.ps1 pour l'intégrer dans images/cartes/."
+    },
+    {
+      "fichier": "images/cartes/3-5_assiette.jpg",
+      "section": "Carte catalogue 3.5",
+      "auteur": "Jay Wennington",
+      "source": "Unsplash – https://unsplash.com/photos/dish-on-white-ceramic-plate-N_Y88TWmGwA",
+      "lien": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=800&h=600&fit=crop&q=75&fm=jpg",
+      "licence": "Licence Unsplash (usage gratuit, commercial et non commercial, sans autorisation ; attribution non obligatoire mais indiquée)",
+      "attribution": "Photo : Jay Wennington / Unsplash",
+      "description": "Assiette gastronomique",
+      "statut": "Sélectionnée et licence vérifiée sur la page Unsplash. Non téléchargée par Claude (accès bloqué) : le site affiche la photo depuis images.unsplash.com tant que le fichier local n'existe pas. Lancer telecharger-photos.ps1 pour l'intégrer dans images/cartes/."
+    },
+    {
+      "fichier": "images/cartes/3-6_fromages.jpg",
+      "section": "Carte catalogue 3.6",
+      "auteur": "blackieshoot",
+      "source": "Unsplash – https://unsplash.com/photos/wedge-shaped-pieces-of-cheese-arranged-in-rows-Xtdnxu4MRyY",
+      "lien": "https://images.unsplash.com/photo-1770833255726-5db635f26abd?w=800&h=600&fit=crop&q=75&fm=jpg",
+      "licence": "Licence Unsplash (usage gratuit, commercial et non commercial, sans autorisation ; attribution non obligatoire mais indiquée)",
+      "attribution": "Photo : blackieshoot / Unsplash",
+      "description": "Parts de fromage alignées",
+      "statut": "Sélectionnée et licence vérifiée sur la page Unsplash. Non téléchargée par Claude (accès bloqué) : le site affiche la photo depuis images.unsplash.com tant que le fichier local n'existe pas. Lancer telecharger-photos.ps1 pour l'intégrer dans images/cartes/."
+    },
+    {
+      "fichier": "images/cartes/3-7_fruits-de-mer.jpg",
+      "section": "Carte catalogue 3.7",
+      "auteur": "Jacques Dillies",
+      "source": "Unsplash – https://unsplash.com/photos/fresh-seafood-displayed-on-ice-at-a-market-stall-iBRBBco41QE",
+      "lien": "https://images.unsplash.com/photo-1775476794742-00e59e943219?w=800&h=600&fit=crop&q=75&fm=jpg",
+      "licence": "Licence Unsplash (usage gratuit, commercial et non commercial, sans autorisation ; attribution non obligatoire mais indiquée)",
+      "attribution": "Photo : Jacques Dillies / Unsplash",
+      "description": "Produits de la mer sur glace",
+      "statut": "Sélectionnée et licence vérifiée sur la page Unsplash. Non téléchargée par Claude (accès bloqué) : le site affiche la photo depuis images.unsplash.com tant que le fichier local n'existe pas. Lancer telecharger-photos.ps1 pour l'intégrer dans images/cartes/."
+    },
+    {
+      "fichier": "images/cartes/3-8_lait.jpg",
+      "section": "Carte catalogue 3.8",
+      "auteur": "Mehrshad Rajabi",
+      "source": "Unsplash – https://unsplash.com/photos/photo-of-milk-bottle-lot-P7MkoYvSnLI",
+      "lien": "https://images.unsplash.com/photo-1523473827533-2a64d0d36748?w=800&h=600&fit=crop&q=75&fm=jpg",
+      "licence": "Licence Unsplash (usage gratuit, commercial et non commercial, sans autorisation ; attribution non obligatoire mais indiquée)",
+      "attribution": "Photo : Mehrshad Rajabi / Unsplash",
+      "description": "Bouteilles de lait",
+      "statut": "Sélectionnée et licence vérifiée sur la page Unsplash. Non téléchargée par Claude (accès bloqué) : le site affiche la photo depuis images.unsplash.com tant que le fichier local n'existe pas. Lancer telecharger-photos.ps1 pour l'intégrer dans images/cartes/."
+    },
+    {
+      "fichier": "images/cartes/3-9_saumon.jpg",
+      "section": "Carte catalogue 3.9",
+      "auteur": "Casey Lee",
+      "source": "Unsplash – https://unsplash.com/photos/salmon-fillet-with-salsa-and-red-wine-awj7sRviVXo",
+      "lien": "https://images.unsplash.com/photo-1467003909585-2f8a72700288?w=800&h=600&fit=crop&q=75&fm=jpg",
+      "licence": "Licence Unsplash (usage gratuit, commercial et non commercial, sans autorisation ; attribution non obligatoire mais indiquée)",
+      "attribution": "Photo : Casey Lee / Unsplash",
+      "description": "Pavé de saumon",
+      "statut": "Sélectionnée et licence vérifiée sur la page Unsplash. Non téléchargée par Claude (accès bloqué) : le site affiche la photo depuis images.unsplash.com tant que le fichier local n'existe pas. Lancer telecharger-photos.ps1 pour l'intégrer dans images/cartes/."
+    },
+    {
+      "fichier": "images/cartes/3-10_charcuterie.jpg",
+      "section": "Carte catalogue 3.10",
+      "auteur": "Danielle Suijkerbuijk",
+      "source": "Unsplash – https://unsplash.com/photos/a-bunch-of-sausage-hanging-from-hooks-in-a-kitchen-NWo2mDYnfjY",
+      "lien": "https://images.unsplash.com/photo-1688895061981-4f7b10d4e4da?w=800&h=600&fit=crop&q=75&fm=jpg",
+      "licence": "Licence Unsplash (usage gratuit, commercial et non commercial, sans autorisation ; attribution non obligatoire mais indiquée)",
+      "attribution": "Photo : Danielle Suijkerbuijk / Unsplash",
+      "description": "Saucissons suspendus",
+      "statut": "Sélectionnée et licence vérifiée sur la page Unsplash. Non téléchargée par Claude (accès bloqué) : le site affiche la photo depuis images.unsplash.com tant que le fichier local n'existe pas. Lancer telecharger-photos.ps1 pour l'intégrer dans images/cartes/."
+    },
+    {
+      "fichier": "images/cartes/4-1_casseroles.jpg",
+      "section": "Carte catalogue 4.1",
+      "auteur": "Francisco Suarez",
+      "source": "Unsplash – https://unsplash.com/photos/stainless-steel-cooking-pots-on-stove-0EkWTSFXwCc",
+      "lien": "https://images.unsplash.com/photo-1588416820614-f8d6ac6cea56?w=800&h=600&fit=crop&q=75&fm=jpg",
+      "licence": "Licence Unsplash (usage gratuit, commercial et non commercial, sans autorisation ; attribution non obligatoire mais indiquée)",
+      "attribution": "Photo : Francisco Suarez / Unsplash",
+      "description": "Casseroles en inox sur le feu",
+      "statut": "Sélectionnée et licence vérifiée sur la page Unsplash. Non téléchargée par Claude (accès bloqué) : le site affiche la photo depuis images.unsplash.com tant que le fichier local n'existe pas. Lancer telecharger-photos.ps1 pour l'intégrer dans images/cartes/."
+    },
+    {
+      "fichier": "images/cartes/4-2_couteaux.jpg",
+      "section": "Carte catalogue 4.2",
+      "auteur": "EMANUELE Ricciardi",
+      "source": "Unsplash – https://unsplash.com/photos/a-row-of-sharp-kitchen-knives-displayed-on-a-rack-4RUMAHI5MJI",
+      "lien": "https://images.unsplash.com/photo-1780761423578-378dea8c11af?w=800&h=600&fit=crop&q=75&fm=jpg",
+      "licence": "Licence Unsplash (usage gratuit, commercial et non commercial, sans autorisation ; attribution non obligatoire mais indiquée)",
+      "attribution": "Photo : EMANUELE Ricciardi / Unsplash",
+      "description": "Couteaux de cuisine sur un support",
+      "statut": "Sélectionnée et licence vérifiée sur la page Unsplash. Non téléchargée par Claude (accès bloqué) : le site affiche la photo depuis images.unsplash.com tant que le fichier local n'existe pas. Lancer telecharger-photos.ps1 pour l'intégrer dans images/cartes/."
+    },
+    {
+      "fichier": "images/cartes/4-3_ustensiles.jpg",
+      "section": "Carte catalogue 4.3",
+      "auteur": "Jaz. Mine",
+      "source": "Unsplash – https://unsplash.com/photos/kitchen-utensils-hang-in-a-professional-kitchen-moN8l2jGBhc",
+      "lien": "https://images.unsplash.com/photo-1749478072094-d21cb929490c?w=800&h=600&fit=crop&q=75&fm=jpg",
+      "licence": "Licence Unsplash (usage gratuit, commercial et non commercial, sans autorisation ; attribution non obligatoire mais indiquée)",
+      "attribution": "Photo : Jaz. Mine / Unsplash",
+      "description": "Ustensiles suspendus en cuisine professionnelle",
+      "statut": "Sélectionnée et licence vérifiée sur la page Unsplash. Non téléchargée par Claude (accès bloqué) : le site affiche la photo depuis images.unsplash.com tant que le fichier local n'existe pas. Lancer telecharger-photos.ps1 pour l'intégrer dans images/cartes/."
+    },
+    {
+      "fichier": "images/cartes/rayon-1.jpg",
+      "section": "Carte du rayon 1",
+      "auteur": "mk. s",
+      "source": "Unsplash – https://unsplash.com/photos/a-variety-of-vegetables-are-displayed-in-wooden-crates-tHHFiw6GNEU",
+      "lien": "https://images.unsplash.com/photo-1632776350300-11016768b521?w=800&h=600&fit=crop&q=75&fm=jpg",
+      "licence": "Licence Unsplash (usage gratuit, commercial et non commercial, sans autorisation ; attribution non obligatoire mais indiquée)",
+      "attribution": "Photo : mk. s / Unsplash",
+      "description": "Légumes en cagettes de bois",
+      "statut": "Sélectionnée et licence vérifiée sur la page Unsplash. Non téléchargée par Claude (accès bloqué) : le site affiche la photo depuis images.unsplash.com tant que le fichier local n'existe pas. Lancer telecharger-photos.ps1 pour l'intégrer dans images/cartes/."
+    },
+    {
+      "fichier": "images/cartes/rayon-2.jpg",
+      "section": "Carte du rayon 2",
+      "auteur": "Jameson Berrios",
+      "source": "Unsplash – https://unsplash.com/photos/various-colorful-spices-piled-high-in-a-market-tfbzEN-GjW4",
+      "lien": "https://images.unsplash.com/photo-1784501025488-001592b6ee31?w=800&h=600&fit=crop&q=75&fm=jpg",
+      "licence": "Licence Unsplash (usage gratuit, commercial et non commercial, sans autorisation ; attribution non obligatoire mais indiquée)",
+      "attribution": "Photo : Jameson Berrios / Unsplash",
+      "description": "Épices en vrac sur un marché",
+      "statut": "Sélectionnée et licence vérifiée sur la page Unsplash. Non téléchargée par Claude (accès bloqué) : le site affiche la photo depuis images.unsplash.com tant que le fichier local n'existe pas. Lancer telecharger-photos.ps1 pour l'intégrer dans images/cartes/."
+    },
+    {
+      "fichier": "images/cartes/rayon-3.jpg",
+      "section": "Carte du rayon 3",
+      "auteur": "Malcolm Broström",
+      "source": "Unsplash – https://unsplash.com/photos/round-cheeses-arranged-on-wooden-shelves-5YjRIGv2WeE",
+      "lien": "https://images.unsplash.com/photo-1764207594001-32e4519ebf5d?w=800&h=600&fit=crop&q=75&fm=jpg",
+      "licence": "Licence Unsplash (usage gratuit, commercial et non commercial, sans autorisation ; attribution non obligatoire mais indiquée)",
+      "attribution": "Photo : Malcolm Broström / Unsplash",
+      "description": "Meules de fromage sur étagères",
+      "statut": "Sélectionnée et licence vérifiée sur la page Unsplash. Non téléchargée par Claude (accès bloqué) : le site affiche la photo depuis images.unsplash.com tant que le fichier local n'existe pas. Lancer telecharger-photos.ps1 pour l'intégrer dans images/cartes/."
+    },
+    {
+      "fichier": "images/cartes/rayon-4.jpg",
+      "section": "Carte du rayon 4",
+      "auteur": "Ricardo Gomez Angel",
+      "source": "Unsplash – https://unsplash.com/photos/commercial-kitchen-with-stainless-steel-equipment-rO6709B116E",
+      "lien": "https://images.unsplash.com/photo-1589109807644-924edf14ee09?w=800&h=600&fit=crop&q=75&fm=jpg",
+      "licence": "Licence Unsplash (usage gratuit, commercial et non commercial, sans autorisation ; attribution non obligatoire mais indiquée)",
+      "attribution": "Photo : Ricardo Gomez Angel / Unsplash",
+      "description": "Cuisine professionnelle en inox",
+      "statut": "Sélectionnée et licence vérifiée sur la page Unsplash. Non téléchargée par Claude (accès bloqué) : le site affiche la photo depuis images.unsplash.com tant que le fichier local n'existe pas. Lancer telecharger-photos.ps1 pour l'intégrer dans images/cartes/."
     }
   ],
   "references_non_telechargees": [
@@ -416,5 +823,6 @@
       "licence_indiquee": "CC BY-SA 3.0",
       "statut": "Non téléchargée (accès bloqué). Auteur à relever sur la page Commons."
     }
-  ]
+  ],
+  "photos_cartes_note": "Photographies d'illustration commerciale (catalogue). Elles ne représentent ni des produits ni des halles METRO."
 }
