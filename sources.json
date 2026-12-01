@@ -558,6 +558,66 @@
       "attribution": "Photo : Ricardo Gomez Angel / Unsplash",
       "description": "Cuisine professionnelle en inox",
       "statut": "Sélectionnée et licence vérifiée sur la page Unsplash. Non téléchargée par Claude (accès bloqué) : le site affiche la photo depuis images.unsplash.com tant que le fichier local n'existe pas. Lancer telecharger-photos.ps1 pour l'intégrer dans images/cartes/."
+    },
+    {
+      "fichier": "images/partie-1/1-2_histoire-1971.jpg",
+      "section": "1.2 Frise chronologique",
+      "auteur": "Non précisé (fourni par l'auteur du rapport)",
+      "source": "Fichier fourni par l'auteur du rapport : « histoire 1971.png » (converti en JPG)",
+      "lien": "",
+      "licence": "Non vérifiée",
+      "attribution": "À vérifier avant publication publique.",
+      "description": "Halle METRO et parking couvert ; illustration de la période 1971. Date réelle de prise de vue non vérifiée : présentée comme illustration de la période."
+    },
+    {
+      "fichier": "images/partie-1/1-2_histoire-1981-1989.jpg",
+      "section": "1.2 Frise chronologique",
+      "auteur": "Non précisé (fourni par l'auteur du rapport)",
+      "source": "Fichier fourni par l'auteur du rapport : « histoire 1981-1989.png » (converti en JPG)",
+      "lien": "",
+      "licence": "Non vérifiée",
+      "attribution": "À vérifier avant publication publique.",
+      "description": "Halle « Grossmarkt METRO » (archive noir et blanc) ; illustration de la période 1981-1989. Date réelle de prise de vue non vérifiée : présentée comme illustration de la période."
+    },
+    {
+      "fichier": "images/partie-1/1-2_histoire-1990-1999.jpg",
+      "section": "1.2 Frise chronologique",
+      "auteur": "Non précisé (fourni par l'auteur du rapport)",
+      "source": "Fichier fourni par l'auteur du rapport : « histoire 1990-1999.png » (converti en JPG)",
+      "lien": "",
+      "licence": "Non vérifiée",
+      "attribution": "À vérifier avant publication publique.",
+      "description": "Façade d'une halle METRO ; illustration de la période 1990-1999. Date réelle de prise de vue non vérifiée : présentée comme illustration de la période."
+    },
+    {
+      "fichier": "images/partie-1/1-2_histoire-2000-2009_cuisiniers.jpg",
+      "section": "1.2 Frise chronologique",
+      "auteur": "Non précisé (fourni par l'auteur du rapport)",
+      "source": "Fichier fourni par l'auteur du rapport : « histoire 2019.png » (converti en JPG)",
+      "lien": "",
+      "licence": "Non vérifiée",
+      "attribution": "À vérifier avant publication publique.",
+      "description": "Cuisiniers professionnels ; illustration de la période 2000-2009 (services et formation). Date réelle de prise de vue non vérifiée : présentée comme illustration de la période."
+    },
+    {
+      "fichier": "images/partie-1/1-2_histoire-2019_e-commerce.jpg",
+      "section": "1.2 Frise chronologique",
+      "auteur": "Non précisé (fourni par l'auteur du rapport)",
+      "source": "Fichier fourni par l'auteur du rapport : « histoire 2022.png » (converti en JPG)",
+      "lien": "",
+      "licence": "Non vérifiée",
+      "attribution": "À vérifier avant publication publique.",
+      "description": "Capture du site e-commerce METRO ; illustration de la période 2019 (digitalisation). Date réelle de prise de vue non vérifiée : présentée comme illustration de la période."
+    },
+    {
+      "fichier": "images/partie-1/1-2_histoire-aujourdhui_dish.jpg",
+      "section": "1.2 Frise chronologique",
+      "auteur": "Non précisé (fourni par l'auteur du rapport)",
+      "source": "Fichier fourni par l'auteur du rapport : « histoire ajd.png » (converti en JPG)",
+      "lien": "",
+      "licence": "Non vérifiée",
+      "attribution": "À vérifier avant publication publique.",
+      "description": "Solutions numériques DISH by METRO ; illustration de la période actuelle. Date réelle de prise de vue non vérifiée : présentée comme illustration de la période."
     }
   ],
   "references_non_telechargees": [

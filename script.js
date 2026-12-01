@@ -369,7 +369,7 @@
           cur = (i + b.etapes.length) % b.etapes.length;
           const e = b.etapes[cur];
           dots.forEach((d, k) => { d.classList.toggle("is-active", k === cur); d.classList.toggle("is-past", k < cur); d.setAttribute("aria-selected", k === cur); d.tabIndex = k === cur ? 0 : -1; });
-          $(".frise__panel", m).innerHTML = `<div class="frise__media">${e.img ? img(e.img, e.cap || e.titre, "", true, e.cap) : dateBadge(e.date)}</div>
+          $(".frise__panel", m).innerHTML = `<div class="frise__media">${e.img ? img(e.img, e.cap || e.titre, "frise__img" + (e.fit === "contain" ? " is-contain" : ""), true, e.cap).replace("<img ", `<img style="object-position:${e.pos || "50% 50%"}" `) : dateBadge(e.date)}</div>
             <div class="frise__text"><span class="frise__date">${e.date}</span><h4>${e.titre}</h4><p>${e.x}</p>${e.cap ? `<p class="frise__cap">${e.cap}</p>` : ""}</div>`;
           $(".frise__count", m).textContent = `Étape ${cur + 1} / ${b.etapes.length}`;
         };
