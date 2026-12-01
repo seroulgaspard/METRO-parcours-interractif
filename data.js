@@ -22,7 +22,6 @@
    ===================================================================== */
 
 const CREDIT_AUTEUR = "Visuel fourni par l'auteur du rapport";
-const CREDIT_SVG = "Illustration originale créée pour le site";
 
 const SITE_DATA = {
   meta: {
@@ -105,14 +104,12 @@ const SITE_DATA = {
     {
       id: 1, nom: "Fruits et légumes", theme: "Les racines de la marque", partie: "L'identité et l'ADN de METRO",
       description: "L'identité et l'ADN de METRO : carte d'identité, histoire, mythe fondateur, plateforme, prisme, persona et positionnement.",
-      cardImage: {"src": "images/cartes/rayon-1.jpg", "url": "https://images.unsplash.com/photo-1632776350300-11016768b521?w=800&h=600&fit=crop&q=75&fm=jpg", "alt": "Légumes en cagettes de bois", "credit": "Photo : mk. s / Unsplash", "page": "https://unsplash.com/photos/a-variety-of-vegetables-are-displayed-in-wooden-crates-tHHFiw6GNEU", "licence": "Licence Unsplash"},
-      detailImage: "images/site/rayon-1_couverture.svg", icone: "leaf", intro: []
+      cardImage: {"src": "images/cartes/rayon-1.jpg", "url": "https://images.unsplash.com/photo-1632776350300-11016768b521?w=800&h=600&fit=crop&q=75&fm=jpg", "alt": "Légumes en cagettes de bois", "credit": "Photo : mk. s / Unsplash", "page": "https://unsplash.com/photos/a-variety-of-vegetables-are-displayed-in-wooden-crates-tHHFiw6GNEU", "licence": "Licence Unsplash"},  icone: "leaf", intro: []
     },
     {
       id: 2, nom: "Épicerie", theme: "Les ingrédients de la communication", partie: "L'analyse sémio-discursive",
       description: "Les signes, les symboles, les discours et les représentations utilisés par METRO.",
-      cardImage: {"src": "images/cartes/rayon-2.jpg", "url": "https://images.unsplash.com/photo-1784501025488-001592b6ee31?w=800&h=600&fit=crop&q=75&fm=jpg", "alt": "Épices en vrac sur un marché", "credit": "Photo : Jameson Berrios / Unsplash", "page": "https://unsplash.com/photos/various-colorful-spices-piled-high-in-a-market-tfbzEN-GjW4", "licence": "Licence Unsplash"},
-      detailImage: "images/site/rayon-2_couverture.svg", icone: "jar",
+      cardImage: {"src": "images/cartes/rayon-2.jpg", "url": "https://images.unsplash.com/photo-1784501025488-001592b6ee31?w=800&h=600&fit=crop&q=75&fm=jpg", "alt": "Épices en vrac sur un marché", "credit": "Photo : Jameson Berrios / Unsplash", "page": "https://unsplash.com/photos/various-colorful-spices-piled-high-in-a-market-tfbzEN-GjW4", "licence": "Licence Unsplash"},  icone: "jar",
       intro: [
         "L'analyse sémio-discursive permet d'étudier les signes, les symboles, les discours et les représentations utilisés par une marque pour transmettre son identité.",
         "Dans le cas de METRO, cette analyse est particulièrement intéressante, car l'entreprise doit réussir à construire un univers reconnaissable tout en conservant une communication adaptée à une clientèle professionnelle."
@@ -121,8 +118,7 @@ const SITE_DATA = {
     {
       id: 3, nom: "Produits frais et gastronomie", theme: "La culture de marque", partie: "L'analyse médiatico-culturelle",
       description: "L'univers culturel de METRO et ses contenus de marque : Brand Content, partenariats, canaux et mesure de la performance.",
-      cardImage: {"src": "images/cartes/rayon-3.jpg", "url": "https://images.unsplash.com/photo-1764207594001-32e4519ebf5d?w=800&h=600&fit=crop&q=75&fm=jpg", "alt": "Meules de fromage sur étagères", "credit": "Photo : Malcolm Broström / Unsplash", "page": "https://unsplash.com/photos/round-cheeses-arranged-on-wooden-shelves-5YjRIGv2WeE", "licence": "Licence Unsplash"},
-      detailImage: "images/site/rayon-3_couverture.svg", icone: "chef",
+      cardImage: {"src": "images/cartes/rayon-3.jpg", "url": "https://images.unsplash.com/photo-1764207594001-32e4519ebf5d?w=800&h=600&fit=crop&q=75&fm=jpg", "alt": "Meules de fromage sur étagères", "credit": "Photo : Malcolm Broström / Unsplash", "page": "https://unsplash.com/photos/round-cheeses-arranged-on-wooden-shelves-5YjRIGv2WeE", "licence": "Licence Unsplash"},  icone: "chef",
       intro: [
         "L'analyse médiatico-culturelle permet de comprendre comment une marque s'inscrit dans un univers culturel et développe des contenus afin de construire une relation avec ses publics.",
         "Dans le cas de METRO, cet univers repose principalement sur la gastronomie, les métiers de bouche, la transmission du savoir-faire et l'entrepreneuriat indépendant."
@@ -131,8 +127,7 @@ const SITE_DATA = {
     {
       id: 4, nom: "Matériel professionnel", theme: "Les outils de l'entrepreneur", partie: "Analyse critique et vision entrepreneuriale",
       description: "SWOT, recommandations stratégiques et enseignements appliqués au projet Alderia Distribution.",
-      cardImage: {"src": "images/cartes/rayon-4.jpg", "url": "https://images.unsplash.com/photo-1589109807644-924edf14ee09?w=800&h=600&fit=crop&q=75&fm=jpg", "alt": "Cuisine professionnelle en inox", "credit": "Photo : Ricardo Gomez Angel / Unsplash", "page": "https://unsplash.com/photos/commercial-kitchen-with-stainless-steel-equipment-rO6709B116E", "licence": "Licence Unsplash"},
-      detailImage: "images/site/rayon-4_couverture.svg", icone: "tool",
+      cardImage: {"src": "images/cartes/rayon-4.jpg", "url": "https://images.unsplash.com/photo-1589109807644-924edf14ee09?w=800&h=600&fit=crop&q=75&fm=jpg", "alt": "Cuisine professionnelle en inox", "credit": "Photo : Ricardo Gomez Angel / Unsplash", "page": "https://unsplash.com/photos/commercial-kitchen-with-stainless-steel-equipment-rO6709B116E", "licence": "Licence Unsplash"},  icone: "tool",
       intro: [
         "Cette quatrième partie ne figure pas directement sur le tableau du professeur. Je l'ai ajoutée afin d'apporter une réflexion personnelle et de dépasser la simple restitution des notions du cours."
       ]
@@ -250,7 +245,6 @@ const SITE_DATA = {
       ref: "1.5", rayon: 1, titre: "Plateforme de marque", titreRapport: "La plateforme de marque",
       description: "Raison d'être, mission, vision, valeurs, promesse, preuves et personnalité : une synthèse personnelle.",
       cardImage: {"src": "images/cartes/1-5_oranges.jpg", "url": "https://images.unsplash.com/photo-1648989976792-5a58bdd3ad05?w=800&h=600&fit=crop&q=75&fm=jpg", "alt": "Pile d'oranges", "credit": "Photo : Eugene Golovesov / Unsplash", "page": "https://unsplash.com/photos/a-pile-of-oranges-sitting-next-to-each-other-VEQu7a2yN6E", "licence": "Licence Unsplash"},
-      detailImage: "images/partie-1/1-5_couverture.svg", credit: CREDIT_SVG,
       contenu: [
         "La plateforme de marque permet de formaliser les éléments stratégiques qui orientent les décisions et la communication d'une entreprise.",
         { t: "mod", m: "tabs", style: "plateforme", head: ["Élément", "Analyse de METRO"], items: [
@@ -293,7 +287,6 @@ const SITE_DATA = {
       ref: "1.7", rayon: 1, titre: "Persona", titreRapport: "Le persona de METRO",
       description: "Thomas, 38 ans, restaurateur indépendant : la fiche client d'un persona fictif représentant la cible.",
       cardImage: {"src": "images/cartes/1-7_legumes-verts.jpg", "url": "https://images.unsplash.com/photo-1542838132-92c53300491e?w=800&h=600&fit=crop&q=75&fm=jpg", "alt": "Légumes verts et salades", "credit": "Photo : nrd / Unsplash", "page": "https://unsplash.com/photos/bunch-of-vegetables-D6Tu_L3chLE", "licence": "Licence Unsplash"},
-      detailImage: "images/partie-1/1-7_couverture.svg", credit: CREDIT_SVG,
       contenu: [
         { t: "mod", m: "persona", nom: "Thomas, 38 ans", mention: "Persona fictif représentant la clientèle cible", initiale: "T",
           profil: ["Restaurateur indépendant", "Gérant d'une petite équipe", "Responsable des achats et de la rentabilité de son établissement."],
@@ -318,7 +311,6 @@ const SITE_DATA = {
       ref: "1.8", rayon: 1, titre: "Positionnement stratégique", titreRapport: "Le positionnement stratégique",
       description: "Offre étendue, expertise professionnelle et services complémentaires : une carte de positionnement qualitative.",
       cardImage: {"src": "images/cartes/1-8_poivrons.jpg", "url": "https://images.unsplash.com/photo-1774712471470-5aa92dfc94ae?w=800&h=600&fit=crop&q=75&fm=jpg", "alt": "Rangées de poivrons jaunes, orange et rouges", "credit": "Photo : Judith Chambers / Unsplash", "page": "https://unsplash.com/photos/rows-of-colorful-bell-peppers-in-yellow-orange-and-red-ICg9zFfjlwE", "licence": "Licence Unsplash"},
-      detailImage: "images/partie-1/1-8_couverture.svg", credit: CREDIT_SVG,
       contenu: [
         "Le positionnement correspond à la place qu'une marque souhaite occuper dans l'esprit de ses clients par rapport à ses concurrents.",
         "METRO possède un positionnement qui combine plusieurs dimensions : une offre étendue, une expertise professionnelle et des services complémentaires.",
@@ -334,7 +326,6 @@ const SITE_DATA = {
       ref: "1.9", rayon: 1, titre: "Identité et image de marque", titreRapport: "L'identité et l'image de marque",
       description: "Ce que METRO souhaite représenter face à ce que les clients perçoivent réellement.",
       cardImage: {"src": "images/cartes/1-9_fruits-marche.jpg", "url": "https://images.unsplash.com/photo-1488459716781-31db52582fe9?w=800&h=600&fit=crop&q=75&fm=jpg", "alt": "Fruits variés sur un marché", "credit": "Photo : Jacopo Maiarelli / Unsplash", "page": "https://unsplash.com/photos/assorted-fruits-at-the-market--gOUx23DNks", "licence": "Licence Unsplash"},
-      detailImage: "images/partie-1/1-9_couverture.svg", credit: CREDIT_SVG,
       contenu: [
         "Il est important de distinguer l'identité de marque de l'image de marque.",
         { t: "mod", m: "compare", a: "Identité de marque", b: "Image de marque", rows: [
@@ -449,8 +440,7 @@ const SITE_DATA = {
     {
       ref: "2.4", rayon: 2, titre: "Analyse sémiologique du logo", titreRapport: "L'analyse sémiologique du logo",
       description: "Le bleu, le jaune, la typographie, le contraste et la lisibilité : ce que dit le logo de METRO.",
-      cardImage: {"src": "images/cartes/2-4_huile.jpg", "url": "https://images.unsplash.com/photo-1474979266404-7eaacbcd87c5?w=800&h=600&fit=crop&q=75&fm=jpg", "alt": "Huile en burette de verre", "credit": "Photo : Roberta Sorge / Unsplash", "page": "https://unsplash.com/photos/clear-glass-cruet-bottle-uOBApnN_K7w", "licence": "Licence Unsplash"},
-      detailImage: "images/partie-2/2-4_couverture.svg", credit: CREDIT_SVG, miseEnAvant: true,
+      cardImage: {"src": "images/cartes/2-4_huile.jpg", "url": "https://images.unsplash.com/photo-1474979266404-7eaacbcd87c5?w=800&h=600&fit=crop&q=75&fm=jpg", "alt": "Huile en burette de verre", "credit": "Photo : Roberta Sorge / Unsplash", "page": "https://unsplash.com/photos/clear-glass-cruet-bottle-uOBApnN_K7w", "licence": "Licence Unsplash"}, miseEnAvant: true,
       contenu: [
         "Le logo de METRO constitue l'un des principaux éléments de reconnaissance de la marque.",
         { t: "mod", m: "logo", zones: [
@@ -468,7 +458,6 @@ const SITE_DATA = {
       ref: "2.5", rayon: 2, titre: "Architecture de marque", titreRapport: "L'architecture de marque",
       description: "METRO Chef, METRO Professional et Aro : trois marques propres pour segmenter l'offre.",
       cardImage: {"src": "images/cartes/2-5_sauce-tomate.jpg", "url": "https://images.unsplash.com/photo-1752627559682-9b7f0f0ded4e?w=800&h=600&fit=crop&q=75&fm=jpg", "alt": "Sauce tomate en préparation", "credit": "Photo : stephan de MARANTHI / Unsplash", "page": "https://unsplash.com/photos/tomato-sauce-being-stirred-with-a-wooden-spoon-GDn4iLAJijo", "licence": "Licence Unsplash"},
-      detailImage: "images/partie-2/2-5_couverture.svg", credit: CREDIT_SVG,
       contenu: [
         "METRO dispose également de plusieurs marques propres lui permettant de segmenter son offre.",
         { t: "mod", m: "cards", style: "marques", items: [
@@ -487,7 +476,6 @@ const SITE_DATA = {
       ref: "2.6", rayon: 2, titre: "Énonciateur", titreRapport: "L'énonciateur de METRO",
       description: "Qui prend la parole au nom de METRO ? L'entreprise, ses collaborateurs, des experts, des chefs, des producteurs et des clients.",
       cardImage: {"src": "images/cartes/2-6_epices.jpg", "url": "https://images.unsplash.com/photo-1596040033229-a9821ebd058d?w=800&h=600&fit=crop&q=75&fm=jpg", "alt": "Épices variées", "credit": "Photo : Ratul Ghosh / Unsplash", "page": "https://unsplash.com/photos/a-variety-of-spices-on-a-white-table-NPrWYa69Mz0", "licence": "Licence Unsplash"},
-      detailImage: "images/partie-2/2-6_couverture.svg", credit: CREDIT_SVG,
       contenu: [
         "L'énonciateur représente celui qui prend la parole au sein du discours de marque.",
         "Dans le cas de METRO, l'énonciateur principal est l'entreprise elle-même, qui adopte une posture de spécialiste de la distribution professionnelle.",
@@ -503,7 +491,6 @@ const SITE_DATA = {
       ref: "2.7", rayon: 2, titre: "Ethos", titreRapport: "L'ethos de la marque",
       description: "Compétence, confiance et proximité : les trois formes d'ethos développées par METRO.",
       cardImage: {"src": "images/cartes/2-7_farine.jpg", "url": "https://images.unsplash.com/photo-1549590143-d5855148a9d5?w=800&h=600&fit=crop&q=75&fm=jpg", "alt": "Farine, œufs et fouet", "credit": "Photo : Mae Mu / Unsplash", "page": "https://unsplash.com/photos/person-pouring-flour-on-table-beside-eggs-and-whisk-rgRbqFweGF0", "licence": "Licence Unsplash"},
-      detailImage: "images/partie-2/2-7_couverture.svg", credit: CREDIT_SVG,
       contenu: [
         "L'ethos correspond à l'image que l'énonciateur construit de lui-même à travers son discours.",
         "METRO développe principalement trois formes d'ethos.",
@@ -521,7 +508,6 @@ const SITE_DATA = {
       ref: "2.8", rayon: 2, titre: "Ethos, logos et pathos", titreRapport: "Le discours de marque : ethos, logos et pathos",
       description: "Crédibilité, arguments rationnels et émotion : les trois dimensions de la rhétorique appliquées à METRO.",
       cardImage: {"src": "images/cartes/2-8_cannelle-epices.jpg", "url": "https://images.unsplash.com/photo-1581600140682-d4e68c8cde32?w=800&h=600&fit=crop&q=75&fm=jpg", "alt": "Cannelle, anis étoilé et épices", "credit": "Photo : Marion Botella / Unsplash", "page": "https://unsplash.com/photos/cinnamon-sticks-and-assorted-culinary-spices-uaHShoIDGeo", "licence": "Licence Unsplash"},
-      detailImage: "images/partie-2/2-8_couverture.svg", credit: CREDIT_SVG,
       contenu: [
         "La communication de METRO peut également être analysée à travers les trois dimensions de la rhétorique.",
         { t: "mod", m: "tabs", style: "rhetorique", head: ["Dimension", "Application à METRO"], items: [
@@ -540,7 +526,6 @@ const SITE_DATA = {
       ref: "2.9", rayon: 2, titre: "Slogan et signatures de marque", titreRapport: "Le slogan et les signatures de marque",
       description: "« Engagé pour les entrepreneurs » et « Engagé pour l'Avenir » : la notion d'engagement au cœur du discours.",
       cardImage: {"src": "images/cartes/2-9_bocaux.jpg", "url": "https://images.unsplash.com/photo-1640348784724-93f7b14d8047?w=800&h=600&fit=crop&q=75&fm=jpg", "alt": "Étagère de bocaux", "credit": "Photo : Ray Shrewsberry / Unsplash", "page": "https://unsplash.com/photos/a-wooden-shelf-filled-with-lots-of-jars-of-food-bhni1zsPiio", "licence": "Licence Unsplash"},
-      detailImage: "images/partie-2/2-9_couverture.svg", credit: CREDIT_SVG,
       contenu: [
         "Le slogan permet de résumer une promesse ou un positionnement à travers une formule facilement mémorisable.",
         "METRO utilise notamment dans sa communication institutionnelle les formulations :",
@@ -557,7 +542,6 @@ const SITE_DATA = {
       ref: "2.10", rayon: 2, titre: "Univers visuel et lieux d'expression", titreRapport: "L'univers visuel et les lieux d'expression de la marque",
       description: "Halles, emballages, catalogues, véhicules, site Internet et événements : six points de contact.",
       cardImage: {"src": "images/cartes/2-10_entrepot.jpg", "url": "https://images.unsplash.com/photo-1785332976732-df01aa7b2fc2?w=800&h=600&fit=crop&q=75&fm=jpg", "alt": "Entrepôt de produits emballés", "credit": "Photo : ADAIR DOS SANTOS / Unsplash", "page": "https://unsplash.com/photos/a-large-warehouse-interior-filled-with-shelves-of-packaged-goods-NDPnodOfTOI", "licence": "Licence Unsplash"},
-      detailImage: "images/partie-2/2-10_couverture.svg", credit: CREDIT_SVG,
       contenu: [
         { t: "mod", m: "lieux", items: [
           { n: "01", titre: "Les halles", x: "Visibilité et reconnaissance.", icone: "store" },
@@ -598,7 +582,6 @@ const SITE_DATA = {
       ref: "3.1", rayon: 3, titre: "Univers culturel de METRO", titreRapport: "L'univers culturel de METRO",
       description: "La gastronomie comme patrimoine culturel : passion, excellence, transmission et commerce indépendant.",
       cardImage: {"src": "images/cartes/3-1_boucherie.jpg", "url": "https://images.unsplash.com/photo-1584048603508-4b31894439a9?w=800&h=600&fit=crop&q=75&fm=jpg", "alt": "Viandes en vitrine", "credit": "Photo : Josie Keam / Unsplash", "page": "https://unsplash.com/photos/raw-meat-on-display-counter-IwVzbH0N0Ds", "licence": "Licence Unsplash"},
-      detailImage: "images/partie-3/3-1_couverture.svg", credit: CREDIT_SVG,
       contenu: [
         "METRO évolue dans un environnement où l'alimentation représente bien plus qu'un simple besoin physiologique.",
         "La gastronomie constitue un patrimoine culturel, un savoir-faire, une source de créativité et un secteur économique important.",
@@ -612,8 +595,7 @@ const SITE_DATA = {
     {
       ref: "3.2", rayon: 3, titre: "Brand Content et Branded Content", titreRapport: "Le Brand Content et le Branded Content",
       description: "Deux façons de produire du contenu au-delà de la publicité, et la frontière parfois floue entre elles.",
-      cardImage: {"src": "images/cartes/3-2_poissons.jpg", "url": "https://images.unsplash.com/photo-1507991426709-5bbee2c6a189?w=800&h=600&fit=crop&q=75&fm=jpg", "alt": "Poissons frais en caisse", "credit": "Photo : Duangphorn Wiriya / Unsplash", "page": "https://unsplash.com/photos/edible-fish-on-crate-lot-vJzsb8W2lhQ", "licence": "Licence Unsplash"},
-      detailImage: "images/partie-3/3-2_couverture.svg", credit: CREDIT_SVG, miseEnAvant: true,
+      cardImage: {"src": "images/cartes/3-2_poissons.jpg", "url": "https://images.unsplash.com/photo-1507991426709-5bbee2c6a189?w=800&h=600&fit=crop&q=75&fm=jpg", "alt": "Poissons frais en caisse", "credit": "Photo : Duangphorn Wiriya / Unsplash", "page": "https://unsplash.com/photos/edible-fish-on-crate-lot-vJzsb8W2lhQ", "licence": "Licence Unsplash"}, miseEnAvant: true,
       contenu: [
         "Ces deux notions permettent d'étudier la façon dont les marques développent des contenus qui dépassent le cadre traditionnel de la publicité.",
         { t: "mod", m: "compare", a: "Brand Content", b: "Branded Content", labels: ["Définition", "Univers", "Exemple", "Objectif"], rows: [
@@ -639,7 +621,6 @@ const SITE_DATA = {
       ref: "3.3", rayon: 3, titre: "Association du contenu de marque", titreRapport: "L'association du contenu de marque",
       description: "Le Bocuse d'Or : partenaire depuis 2005, sponsor principal depuis 2013.",
       cardImage: {"src": "images/cartes/3-3_dressage.jpg", "url": "https://images.unsplash.com/photo-1775513153018-0c7ac7899751?w=800&h=600&fit=crop&q=75&fm=jpg", "alt": "Chef dressant une assiette gastronomique", "credit": "Photo : Alfonso Betancourt / Unsplash", "page": "https://unsplash.com/photos/chef-carefully-plating-a-gourmet-dish-with-tweezers-q4nWGwVM2Vk", "licence": "Licence Unsplash"},
-      detailImage: "images/partie-3/3-3_couverture.svg", credit: CREDIT_SVG,
       contenu: [
         { t: "mod", m: "methodes", actif: "3.3" },
         "L'association consiste à rapprocher l'identité d'une marque d'un contenu, d'une personnalité ou d'un événement culturel.",
@@ -658,7 +639,6 @@ const SITE_DATA = {
       ref: "3.4", rayon: 3, titre: "Intégration du contenu de marque", titreRapport: "L'intégration du contenu de marque",
       description: "Quand le produit devient un élément utile au contenu, comme les ingrédients fournis lors des épreuves du Bocuse d'Or.",
       cardImage: {"src": "images/cartes/3-4_sauce-viande.jpg", "url": "https://images.unsplash.com/photo-1663530761401-15eefb544889?w=800&h=600&fit=crop&q=75&fm=jpg", "alt": "Chef nappant une pièce de viande", "credit": "Photo : Urban Gyllström / Unsplash", "page": "https://unsplash.com/photos/chef-pouring-sauce-over-plated-steak-MaWMfm-HCqQ", "licence": "Licence Unsplash"},
-      detailImage: "images/partie-3/3-4_couverture.svg", credit: CREDIT_SVG,
       contenu: [
         { t: "mod", m: "methodes", actif: "3.4" },
         "L'intégration consiste à inscrire la marque ou ses produits directement dans un contenu.",
@@ -675,7 +655,6 @@ const SITE_DATA = {
       ref: "3.5", rayon: 3, titre: "Édition du contenu de marque", titreRapport: "L'édition du contenu de marque",
       description: "Catalogues, guides, articles, recettes et contenus pédagogiques : METRO comme média de référence.",
       cardImage: {"src": "images/cartes/3-5_assiette.jpg", "url": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=800&h=600&fit=crop&q=75&fm=jpg", "alt": "Assiette gastronomique", "credit": "Photo : Jay Wennington / Unsplash", "page": "https://unsplash.com/photos/dish-on-white-ceramic-plate-N_Y88TWmGwA", "licence": "Licence Unsplash"},
-      detailImage: "images/partie-3/3-5_couverture.svg", credit: CREDIT_SVG,
       contenu: [
         { t: "mod", m: "methodes", actif: "3.5" },
         "L'édition désigne ici la capacité de la marque à construire et à diffuser sa propre ligne éditoriale.",
@@ -691,7 +670,6 @@ const SITE_DATA = {
       ref: "3.6", rayon: 3, titre: "Commande de contenu de marque", titreRapport: "La commande de contenu de marque",
       description: "Faire réaliser un contenu par un chef, un vidéaste, une agence ou un journaliste, sans perdre la cohérence éditoriale.",
       cardImage: {"src": "images/cartes/3-6_fromages.jpg", "url": "https://images.unsplash.com/photo-1770833255726-5db635f26abd?w=800&h=600&fit=crop&q=75&fm=jpg", "alt": "Parts de fromage alignées", "credit": "Photo : blackieshoot / Unsplash", "page": "https://unsplash.com/photos/wedge-shaped-pieces-of-cheese-arranged-in-rows-Xtdnxu4MRyY", "licence": "Licence Unsplash"},
-      detailImage: "images/partie-3/3-6_couverture.svg", credit: CREDIT_SVG,
       contenu: [
         { t: "mod", m: "methodes", actif: "3.6" },
         "La commande consiste pour une marque à faire réaliser un contenu par un acteur externe.",
@@ -708,7 +686,6 @@ const SITE_DATA = {
       ref: "3.7", rayon: 3, titre: "Canaux de marque", titreRapport: "Les canaux de marque",
       description: "Catalogues, site Internet, réseaux sociaux, salons, halles et collaborateurs : les points de contact de METRO.",
       cardImage: {"src": "images/cartes/3-7_fruits-de-mer.jpg", "url": "https://images.unsplash.com/photo-1775476794742-00e59e943219?w=800&h=600&fit=crop&q=75&fm=jpg", "alt": "Produits de la mer sur glace", "credit": "Photo : Jacques Dillies / Unsplash", "page": "https://unsplash.com/photos/fresh-seafood-displayed-on-ice-at-a-market-stall-iBRBBco41QE", "licence": "Licence Unsplash"},
-      detailImage: "images/partie-3/3-7_couverture.svg", credit: CREDIT_SVG,
       contenu: [
         "METRO utilise plusieurs types de canaux pour communiquer avec sa clientèle et diffuser ses contenus.",
         { t: "mod", m: "canaux", centre: "Les professionnels", items: [
@@ -727,7 +704,6 @@ const SITE_DATA = {
       ref: "3.8", rayon: 3, titre: "Paid, Owned, Earned et Shared Media", titreRapport: "Les médias Paid, Owned, Earned et Shared",
       description: "Le modèle POES : médias payés, détenus, obtenus et partagés, entre contrôle du discours et crédibilité.",
       cardImage: {"src": "images/cartes/3-8_lait.jpg", "url": "https://images.unsplash.com/photo-1523473827533-2a64d0d36748?w=800&h=600&fit=crop&q=75&fm=jpg", "alt": "Bouteilles de lait", "credit": "Photo : Mehrshad Rajabi / Unsplash", "page": "https://unsplash.com/photos/photo-of-milk-bottle-lot-P7MkoYvSnLI", "licence": "Licence Unsplash"},
-      detailImage: "images/partie-3/3-8_couverture.svg", credit: CREDIT_SVG,
       contenu: [
         "Le modèle POES permet de mieux comprendre la répartition des canaux de communication d'une entreprise.",
         { t: "mod", m: "poes", items: [
@@ -746,8 +722,7 @@ const SITE_DATA = {
     {
       ref: "3.9", rayon: 3, titre: "Les entrepreneurs de demain", titreRapport: "Proposition de stratégie de contenu : « Les entrepreneurs de demain »",
       description: "Ma proposition de série documentaire : suivre des entrepreneurs, de la création du projet à l'ouverture.",
-      cardImage: {"src": "images/cartes/3-9_saumon.jpg", "url": "https://images.unsplash.com/photo-1467003909585-2f8a72700288?w=800&h=600&fit=crop&q=75&fm=jpg", "alt": "Pavé de saumon", "credit": "Photo : Casey Lee / Unsplash", "page": "https://unsplash.com/photos/salmon-fillet-with-salsa-and-red-wine-awj7sRviVXo", "licence": "Licence Unsplash"},
-      detailImage: "images/partie-3/3-9_couverture.svg", credit: CREDIT_SVG, miseEnAvant: true,
+      cardImage: {"src": "images/cartes/3-9_saumon.jpg", "url": "https://images.unsplash.com/photo-1467003909585-2f8a72700288?w=800&h=600&fit=crop&q=75&fm=jpg", "alt": "Pavé de saumon", "credit": "Photo : Casey Lee / Unsplash", "page": "https://unsplash.com/photos/salmon-fillet-with-salsa-and-red-wine-awj7sRviVXo", "licence": "Licence Unsplash"}, miseEnAvant: true,
       contenu: [
         "À partir des notions abordées en cours, j'ai imaginé une stratégie de contenu que METRO pourrait développer pour renforcer sa proximité avec les entrepreneurs indépendants.",
         "Le concept serait de réaliser une série documentaire consacrée à des professionnels qui souhaitent créer ou développer leur établissement.",
@@ -777,7 +752,6 @@ const SITE_DATA = {
       ref: "3.10", rayon: 3, titre: "Mesure de la performance", titreRapport: "La mesure de la performance des contenus",
       description: "Notoriété, croissance, engagement, conversion, fidélisation, satisfaction et rentabilité : les indicateurs à suivre.",
       cardImage: {"src": "images/cartes/3-10_charcuterie.jpg", "url": "https://images.unsplash.com/photo-1688895061981-4f7b10d4e4da?w=800&h=600&fit=crop&q=75&fm=jpg", "alt": "Saucissons suspendus", "credit": "Photo : Danielle Suijkerbuijk / Unsplash", "page": "https://unsplash.com/photos/a-bunch-of-sausage-hanging-from-hooks-in-a-kitchen-NWo2mDYnfjY", "licence": "Licence Unsplash"},
-      detailImage: "images/partie-3/3-10_couverture.svg", credit: CREDIT_SVG,
       contenu: [
         "Une stratégie de communication doit être mesurable afin de déterminer si elle contribue réellement aux objectifs de l'entreprise.",
         { t: "mod", m: "dashboard", head: ["Catégorie", "Indicateurs"], rows: [
@@ -800,8 +774,7 @@ const SITE_DATA = {
     {
       ref: "4.1", rayon: 4, titre: "Analyse SWOT", titreRapport: "Analyse SWOT de la marque METRO",
       description: "Forces, faiblesses, opportunités et menaces : une analyse personnelle de la marque METRO.",
-      cardImage: {"src": "images/cartes/4-1_casseroles.jpg", "url": "https://images.unsplash.com/photo-1588416820614-f8d6ac6cea56?w=800&h=600&fit=crop&q=75&fm=jpg", "alt": "Casseroles en inox sur le feu", "credit": "Photo : Francisco Suarez / Unsplash", "page": "https://unsplash.com/photos/stainless-steel-cooking-pots-on-stove-0EkWTSFXwCc", "licence": "Licence Unsplash"},
-      detailImage: "images/partie-4/4-1_couverture.svg", credit: CREDIT_SVG, miseEnAvant: true,
+      cardImage: {"src": "images/cartes/4-1_casseroles.jpg", "url": "https://images.unsplash.com/photo-1588416820614-f8d6ac6cea56?w=800&h=600&fit=crop&q=75&fm=jpg", "alt": "Casseroles en inox sur le feu", "credit": "Photo : Francisco Suarez / Unsplash", "page": "https://unsplash.com/photos/stainless-steel-cooking-pots-on-stove-0EkWTSFXwCc", "licence": "Licence Unsplash"}, miseEnAvant: true,
       contenu: [
         { t: "mod", m: "swot",
           forces: ["Forte reconnaissance.", "Expertise B2B.", "Réseau de distribution.", "Marques propres.", "Diversité des services.", "Légitimité gastronomique."],
@@ -817,7 +790,6 @@ const SITE_DATA = {
       ref: "4.2", rayon: 4, titre: "Recommandations stratégiques", titreRapport: "Mes recommandations stratégiques",
       description: "Accompagner les créateurs, développer la communauté, renforcer le numérique et humaniser la marque.",
       cardImage: {"src": "images/cartes/4-2_couteaux.jpg", "url": "https://images.unsplash.com/photo-1780761423578-378dea8c11af?w=800&h=600&fit=crop&q=75&fm=jpg", "alt": "Couteaux de cuisine sur un support", "credit": "Photo : EMANUELE Ricciardi / Unsplash", "page": "https://unsplash.com/photos/a-row-of-sharp-kitchen-knives-displayed-on-a-rack-4RUMAHI5MJI", "licence": "Licence Unsplash"},
-      detailImage: "images/partie-4/4-2_couverture.svg", credit: CREDIT_SVG,
       contenu: [
         { t: "mod", m: "cards", style: "reco", items: [
           { tag: "01", titre: "Renforcer l'accompagnement des créateurs d'entreprise", x: ["METRO pourrait développer davantage son accompagnement des futurs restaurateurs en proposant des ressources consacrées à la création d'entreprise, au business plan, à la gestion des stocks et à la rentabilité.", "Cette stratégie permettrait de construire une relation commerciale avant même l'ouverture des établissements."] },

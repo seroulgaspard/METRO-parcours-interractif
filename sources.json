@@ -90,15 +90,6 @@
       "attribution": "À vérifier avant publication publique ; voir README, section Images."
     },
     {
-      "fichier": "images/partie-1/1-5_couverture.svg",
-      "section": "Fiche 1.5",
-      "auteur": "Illustration originale créée pour le site",
-      "source": "Création originale (SVG)",
-      "lien": "",
-      "licence": "Libre d'utilisation dans le cadre du projet",
-      "attribution": "Aucune"
-    },
-    {
       "fichier": "images/partie-1/1-6_couverture.jpg",
       "section": "1.6 Prisme d'identité de Kapferer",
       "auteur": "Non précisé (fourni par l'auteur du rapport)",
@@ -106,42 +97,6 @@
       "lien": "",
       "licence": "Non vérifiée",
       "attribution": "À vérifier avant publication publique ; voir README, section Images."
-    },
-    {
-      "fichier": "images/partie-1/1-7_couverture.svg",
-      "section": "Fiche 1.7",
-      "auteur": "Illustration originale créée pour le site",
-      "source": "Création originale (SVG)",
-      "lien": "",
-      "licence": "Libre d'utilisation dans le cadre du projet",
-      "attribution": "Aucune"
-    },
-    {
-      "fichier": "images/partie-1/1-8_couverture.svg",
-      "section": "Fiche 1.8",
-      "auteur": "Illustration originale créée pour le site",
-      "source": "Création originale (SVG)",
-      "lien": "",
-      "licence": "Libre d'utilisation dans le cadre du projet",
-      "attribution": "Aucune"
-    },
-    {
-      "fichier": "images/partie-1/1-9_couverture.svg",
-      "section": "Fiche 1.9",
-      "auteur": "Illustration originale créée pour le site",
-      "source": "Création originale (SVG)",
-      "lien": "",
-      "licence": "Libre d'utilisation dans le cadre du projet",
-      "attribution": "Aucune"
-    },
-    {
-      "fichier": "images/partie-2/2-10_couverture.svg",
-      "section": "Fiche 2.10",
-      "auteur": "Illustration originale créée pour le site",
-      "source": "Création originale (SVG)",
-      "lien": "",
-      "licence": "Libre d'utilisation dans le cadre du projet",
-      "attribution": "Aucune"
     },
     {
       "fichier": "images/partie-2/2-11_couverture.jpg",
@@ -180,168 +135,6 @@
       "attribution": "À vérifier avant publication publique ; voir README, section Images."
     },
     {
-      "fichier": "images/partie-2/2-4_couverture.svg",
-      "section": "Fiche 2.4",
-      "auteur": "Illustration originale créée pour le site",
-      "source": "Création originale (SVG)",
-      "lien": "",
-      "licence": "Libre d'utilisation dans le cadre du projet",
-      "attribution": "Aucune"
-    },
-    {
-      "fichier": "images/partie-2/2-5_couverture.svg",
-      "section": "Fiche 2.5",
-      "auteur": "Illustration originale créée pour le site",
-      "source": "Création originale (SVG)",
-      "lien": "",
-      "licence": "Libre d'utilisation dans le cadre du projet",
-      "attribution": "Aucune"
-    },
-    {
-      "fichier": "images/partie-2/2-6_couverture.svg",
-      "section": "Fiche 2.6",
-      "auteur": "Illustration originale créée pour le site",
-      "source": "Création originale (SVG)",
-      "lien": "",
-      "licence": "Libre d'utilisation dans le cadre du projet",
-      "attribution": "Aucune"
-    },
-    {
-      "fichier": "images/partie-2/2-7_couverture.svg",
-      "section": "Fiche 2.7",
-      "auteur": "Illustration originale créée pour le site",
-      "source": "Création originale (SVG)",
-      "lien": "",
-      "licence": "Libre d'utilisation dans le cadre du projet",
-      "attribution": "Aucune"
-    },
-    {
-      "fichier": "images/partie-2/2-8_couverture.svg",
-      "section": "Fiche 2.8",
-      "auteur": "Illustration originale créée pour le site",
-      "source": "Création originale (SVG)",
-      "lien": "",
-      "licence": "Libre d'utilisation dans le cadre du projet",
-      "attribution": "Aucune"
-    },
-    {
-      "fichier": "images/partie-2/2-9_couverture.svg",
-      "section": "Fiche 2.9",
-      "auteur": "Illustration originale créée pour le site",
-      "source": "Création originale (SVG)",
-      "lien": "",
-      "licence": "Libre d'utilisation dans le cadre du projet",
-      "attribution": "Aucune"
-    },
-    {
-      "fichier": "images/partie-3/3-10_couverture.svg",
-      "section": "Fiche 3.10",
-      "auteur": "Illustration originale créée pour le site",
-      "source": "Création originale (SVG)",
-      "lien": "",
-      "licence": "Libre d'utilisation dans le cadre du projet",
-      "attribution": "Aucune"
-    },
-    {
-      "fichier": "images/partie-3/3-1_couverture.svg",
-      "section": "Fiche 3.1",
-      "auteur": "Illustration originale créée pour le site",
-      "source": "Création originale (SVG)",
-      "lien": "",
-      "licence": "Libre d'utilisation dans le cadre du projet",
-      "attribution": "Aucune"
-    },
-    {
-      "fichier": "images/partie-3/3-2_couverture.svg",
-      "section": "Fiche 3.2",
-      "auteur": "Illustration originale créée pour le site",
-      "source": "Création originale (SVG)",
-      "lien": "",
-      "licence": "Libre d'utilisation dans le cadre du projet",
-      "attribution": "Aucune"
-    },
-    {
-      "fichier": "images/partie-3/3-3_couverture.svg",
-      "section": "Fiche 3.3",
-      "auteur": "Illustration originale créée pour le site",
-      "source": "Création originale (SVG)",
-      "lien": "",
-      "licence": "Libre d'utilisation dans le cadre du projet",
-      "attribution": "Aucune"
-    },
-    {
-      "fichier": "images/partie-3/3-4_couverture.svg",
-      "section": "Fiche 3.4",
-      "auteur": "Illustration originale créée pour le site",
-      "source": "Création originale (SVG)",
-      "lien": "",
-      "licence": "Libre d'utilisation dans le cadre du projet",
-      "attribution": "Aucune"
-    },
-    {
-      "fichier": "images/partie-3/3-5_couverture.svg",
-      "section": "Fiche 3.5",
-      "auteur": "Illustration originale créée pour le site",
-      "source": "Création originale (SVG)",
-      "lien": "",
-      "licence": "Libre d'utilisation dans le cadre du projet",
-      "attribution": "Aucune"
-    },
-    {
-      "fichier": "images/partie-3/3-6_couverture.svg",
-      "section": "Fiche 3.6",
-      "auteur": "Illustration originale créée pour le site",
-      "source": "Création originale (SVG)",
-      "lien": "",
-      "licence": "Libre d'utilisation dans le cadre du projet",
-      "attribution": "Aucune"
-    },
-    {
-      "fichier": "images/partie-3/3-7_couverture.svg",
-      "section": "Fiche 3.7",
-      "auteur": "Illustration originale créée pour le site",
-      "source": "Création originale (SVG)",
-      "lien": "",
-      "licence": "Libre d'utilisation dans le cadre du projet",
-      "attribution": "Aucune"
-    },
-    {
-      "fichier": "images/partie-3/3-8_couverture.svg",
-      "section": "Fiche 3.8",
-      "auteur": "Illustration originale créée pour le site",
-      "source": "Création originale (SVG)",
-      "lien": "",
-      "licence": "Libre d'utilisation dans le cadre du projet",
-      "attribution": "Aucune"
-    },
-    {
-      "fichier": "images/partie-3/3-9_couverture.svg",
-      "section": "Fiche 3.9",
-      "auteur": "Illustration originale créée pour le site",
-      "source": "Création originale (SVG)",
-      "lien": "",
-      "licence": "Libre d'utilisation dans le cadre du projet",
-      "attribution": "Aucune"
-    },
-    {
-      "fichier": "images/partie-4/4-1_couverture.svg",
-      "section": "Fiche 4.1",
-      "auteur": "Illustration originale créée pour le site",
-      "source": "Création originale (SVG)",
-      "lien": "",
-      "licence": "Libre d'utilisation dans le cadre du projet",
-      "attribution": "Aucune"
-    },
-    {
-      "fichier": "images/partie-4/4-2_couverture.svg",
-      "section": "Fiche 4.2",
-      "auteur": "Illustration originale créée pour le site",
-      "source": "Création originale (SVG)",
-      "lien": "",
-      "licence": "Libre d'utilisation dans le cadre du projet",
-      "attribution": "Aucune"
-    },
-    {
       "fichier": "images/partie-4/4-3_parcours-client-cedevita.jpg",
       "section": "4.3 Enseignements et application à Alderia Distribution",
       "auteur": "Non précisé (fourni par l'auteur du rapport)",
@@ -358,42 +151,6 @@
       "lien": "",
       "licence": "Non vérifiée",
       "attribution": "À vérifier avant publication publique ; voir README, section Images."
-    },
-    {
-      "fichier": "images/site/rayon-1_couverture.svg",
-      "section": "Panneau de rayon 1",
-      "auteur": "Illustration originale créée pour le site",
-      "source": "Création originale (SVG)",
-      "lien": "",
-      "licence": "Libre d'utilisation dans le cadre du projet",
-      "attribution": "Aucune"
-    },
-    {
-      "fichier": "images/site/rayon-2_couverture.svg",
-      "section": "Panneau de rayon 2",
-      "auteur": "Illustration originale créée pour le site",
-      "source": "Création originale (SVG)",
-      "lien": "",
-      "licence": "Libre d'utilisation dans le cadre du projet",
-      "attribution": "Aucune"
-    },
-    {
-      "fichier": "images/site/rayon-3_couverture.svg",
-      "section": "Panneau de rayon 3",
-      "auteur": "Illustration originale créée pour le site",
-      "source": "Création originale (SVG)",
-      "lien": "",
-      "licence": "Libre d'utilisation dans le cadre du projet",
-      "attribution": "Aucune"
-    },
-    {
-      "fichier": "images/site/rayon-4_couverture.svg",
-      "section": "Panneau de rayon 4",
-      "auteur": "Illustration originale créée pour le site",
-      "source": "Création originale (SVG)",
-      "lien": "",
-      "licence": "Libre d'utilisation dans le cadre du projet",
-      "attribution": "Aucune"
     },
     {
       "fichier": "images/cartes/1-1_pommes-rouges.jpg",

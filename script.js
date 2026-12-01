@@ -158,10 +158,10 @@
     $("#search-btn").innerHTML = icon("search");
     $("#menu-list").innerHTML = [
       `<li><a href="#/">Accueil</a></li>`,
-      ...D.rayons.map((r) => `<li><a href="#/rayon/${r.id}"><span class="menu__num">${r.id}</span>${esc(r.nom)}</a></li>`),
+      ...D.rayons.map((r) => `<li><a href="#/rayon/${r.id}" title="Rayon ${r.id} – ${esc(r.nom)}"><span class="menu__num">${r.id}</span><span class="menu__full">${esc(r.nom)}</span><span class="menu__short">${esc(["", "Fruits et légumes", "Épicerie", "Produits frais", "Matériel pro"][r.id] || r.nom)}</span></a></li>`),
       `<li><a href="#/plan"><span data-icon="map"></span>Plan du magasin</a></li>`,
       `<li><a href="#/sommaire">Sommaire</a></li>`,
-      `<li><a href="#/caisse" class="menu__checkout">Passage en caisse</a></li>`
+      `<li class="menu__checkout-li"><a href="#/caisse" class="menu__checkout"><span data-icon="cart"></span>Passage en caisse</a></li>`
     ].join("");
     $("#footer-slogan").textContent = D.meta.slogan;
     $("#footer-author").textContent = `${D.meta.edition} · ${D.meta.auteur} – ${D.meta.formation} · ${D.meta.cours}`;
@@ -255,8 +255,17 @@
   function cardImg(item, alt) {
     const c = item.cardImage;
     if (!c) return img(item.detailImage, alt, "card__img");
-    const chain = [c.url, item.detailImage].filter(Boolean).join("|");
+    const chain = c.url || "";
     return `<img src="${esc(c.src || c.url)}" alt="${esc(c.alt || strip(alt))}" class="card__img" loading="lazy" decoding="async" data-fallback="${esc(chain)}" onerror="metroImgFail(this)">`;
+  }
+  /* Photo principale de la fiche détaillée : la même que la carte produit */
+  function productPhoto(f) {
+    const c = f.cardImage;
+    if (!c) return img(f.detailImage, f.titre, "", true, f.titre);
+    const cap = `${c.alt} – ${c.credit}`;
+    const chain = c.url || "";
+    return `<img src="${esc(c.src || c.url)}" alt="${esc(c.alt)}" class="zoomable" decoding="async" data-cap="${esc(cap)}" tabindex="0" role="button" aria-label="Agrandir : ${esc(c.alt)}" data-fallback="${esc(chain)}" onerror="metroImgFail(this)">
+      <p class="product__credit">${esc(c.credit)}</p>`;
   }
   function card(f) {
     return `<article class="card${has("read", f.ref) ? " is-read" : ""}" data-ref="${f.ref}">
@@ -994,8 +1003,7 @@
       <div class="container section product-page">
         <nav class="crumbs" aria-label="Fil d'Ariane"><a href="#/">Accueil</a> <span>›</span> <a href="#/rayon/${r.id}">Rayon ${r.id} – ${esc(r.nom)}</a> <span>›</span> Réf. ${f.ref}</nav>
         <div class="product">
-          <div class="product__media">${img(f.detailImage, f.titre, "", true, f.titre)}${hasModule(f) ? `<span class="card__tag">Module interactif</span>` : ""}
-            <p class="product__credit">${esc(f.credit || "")}</p></div>
+          <div class="product__media">${productPhoto(f)}</div>
           <div class="product__info">
             <p class="product__ref"><span class="product__shelf">Rayon ${r.id} – ${esc(r.nom)}</span> Réf. ${f.ref}</p>
             <h1>${esc(f.titre)}</h1>

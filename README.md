@@ -44,14 +44,14 @@ Tout le texte est dans `data.js`, objet `SITE_DATA` :
 - `meta` : titre, auteur, formation, chemin du PDF ;
 - `introduction`, `conclusion`, `bibliographie`, `remerciement` ;
 - `rayons` : les 4 parties et leur introduction ;
-- `fiches` : les 33 fiches. Chaque fiche a `ref`, `rayon`, `titre`, `description`, `cardImage`, `detailImage`, `contenu` et `sources`.
+- `fiches` : les 33 fiches. Chaque fiche a `ref`, `rayon`, `titre`, `description`, `cardImage`, `detailImage` (quand la fiche a une illustration académique), `contenu` et `sources`.
 
 Deux types d'images :
 
-- `cardImage` : photographie commerciale affichée dans le catalogue (cartes, rayons de l'accueil, bannière de rayon, panier). Champs : `src` (fichier local dans `images/cartes/`), `url` (même photo sur Unsplash), `alt`, `credit`, `page`.
-- `detailImage` : illustration académique affichée en haut de la fiche détaillée (schéma, infographie, prisme…).
+- `cardImage` : photographie commerciale affichée sur la carte du catalogue **et en haut de la fiche détaillée** (même photo), ainsi que pour les rayons de l'accueil, la bannière de rayon et le panier. Champs : `src` (fichier local dans `images/cartes/`), `url` (même photo sur Unsplash), `alt`, `credit`, `page`.
+- `detailImage` : illustration académique de la fiche (infographie, prisme, photographies fournies). Elle est affichée dans le corps du contenu, sous la présentation du produit ; les schémas, graphiques et modules interactifs y restent aussi.
 
-Ordre d'affichage d'une carte : le fichier local `src`, sinon la photo en ligne `url`, sinon l'illustration `detailImage`.
+Ordre d'affichage d'une carte : le fichier local `src`, sinon la photo en ligne `url`, sinon un visuel neutre METRO.
 
 Le champ `contenu` est une liste de blocs :
 
@@ -80,9 +80,9 @@ Ces photos illustrent l'univers d'un magasin de gros ; elles ne montrent ni des 
 ### Illustrations des fiches
 
 Convention de nommage : `images/partie-N/N-M_description.jpg` (par exemple `images/partie-2/2-4_couverture.jpg`).
-Pour remplacer un visuel, garder le même nom de fichier, ou changer le champ `image` de la fiche dans `data.js`. Si une image est introuvable, le site affiche un visuel neutre METRO au lieu d'un bloc vide.
+Pour remplacer un visuel, garder le même nom de fichier, ou changer le champ `cardImage` ou le bloc `img` de la fiche dans `data.js`. Si une image est introuvable, le site affiche un visuel neutre METRO au lieu d'un bloc vide.
 
-Chaque image est créditée dans `sources.json`. Les images fournies par l'auteur ont une licence **non vérifiée** : avant toute diffusion publique, vérifier que leur réutilisation est autorisée. Les SVG sont des schémas originaux créés pour le site. Aucune photo n'est présentée comme une archive historique, une halle METRO identifiée ou une preuve de partenariat.
+Chaque image est créditée dans `sources.json`. Les images fournies par l'auteur ont une licence **non vérifiée** : avant toute diffusion publique, vérifier que leur réutilisation est autorisée. Aucune photo n'est présentée comme une archive historique, une halle METRO identifiée ou une preuve de partenariat.
 
 ## Fonctionnalités
 
