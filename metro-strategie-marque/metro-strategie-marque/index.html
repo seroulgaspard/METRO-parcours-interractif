@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>METRO – Les ingrédients d'une marque forte</title>
+  <meta name="description" content="Tous les ingrédients pour construire une marque forte. Rapport de stratégie de marque sur METRO – projet pédagogique INSEEC BBA4.">
+  <meta name="theme-color" content="#003B70">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a class="skip-link" href="#app">Aller au contenu</a>
+
+  <!-- Bandeau promotionnel -->
+  <div class="promo" id="promo" aria-live="polite"></div>
+
+  <!-- En-tête e-commerce -->
+  <header class="header" id="header">
+    <div class="header__main container">
+      <button class="icon-btn header__burger" id="burger" aria-label="Ouvrir le menu des rayons" aria-expanded="false" aria-controls="menu"></button>
+
+      <a href="#/" class="logo" aria-label="Accueil – METRO, les ingrédients d'une marque forte">
+        <span class="logo__mark">METRO</span>
+        <span class="logo__text">Les ingrédients<br>d'une marque forte</span>
+      </a>
+
+      <form class="search" id="search-form" role="search">
+        <label for="search-input" class="sr-only">Rechercher une notion</label>
+        <input type="search" id="search-input" placeholder="Rechercher parmi les 33 références (ex. Kapferer, logo, SWOT…)" autocomplete="off">
+        <button type="submit" class="search__btn" aria-label="Lancer la recherche" id="search-btn"></button>
+        <div class="search__suggest" id="search-suggest" role="listbox" hidden></div>
+      </form>
+
+      <nav class="header__actions" aria-label="Mon espace">
+        <a href="#/sommaire" class="action" id="act-progress" title="Progression de lecture">
+          <span class="action__icon" data-icon="book"></span>
+          <span class="action__label"><span id="progress-count">0/33</span><small>lues</small></span>
+        </a>
+        <a href="#/favoris" class="action" title="Mes favoris">
+          <span class="action__icon" data-icon="heart"></span>
+          <span class="badge" id="fav-count">0</span>
+          <span class="action__label">Favoris</span>
+        </a>
+        <a href="#/panier" class="action action--cart" id="cart-link" title="Mon panier de connaissances">
+          <span class="action__icon" data-icon="cart"></span>
+          <span class="badge badge--yellow" id="cart-count">0</span>
+          <span class="action__label"><span id="cart-time">0 min</span><small>Panier</small></span>
+        </a>
+      </nav>
+    </div>
+
+    <!-- Barre de navigation -->
+    <nav class="menu" id="menu" aria-label="Navigation principale">
+      <div class="container menu__inner">
+        <ul class="menu__list" id="menu-list"></ul>
+        <div class="menu__tools">
+          <button class="tool-btn" id="reading-toggle" aria-pressed="false" title="Mode lecture sans distraction" aria-label="Mode lecture">
+            <span data-icon="eye"></span><span>Mode lecture</span>
+          </button>
+          <a class="tool-btn" href="#/rapport" title="Imprimer le rapport complet" aria-label="Imprimer le rapport complet">
+            <span data-icon="print"></span><span>Imprimer</span>
+          </a>
+        </div>
+      </div>
+    </nav>
+    <div class="readbar" aria-hidden="true"><div class="readbar__fill" id="readbar"></div></div>
+  </header>
+
+  <!-- Contenu (généré par script.js selon la page) -->
+  <main id="app" tabindex="-1"></main>
+
+  <footer class="footer">
+    <div class="container footer__grid">
+      <div>
+        <span class="logo__mark logo__mark--small">METRO</span>
+        <p class="footer__slogan" id="footer-slogan"></p>
+        <p id="footer-author"></p>
+      </div>
+      <div>
+        <h3>Le magasin</h3>
+        <ul id="footer-rayons"></ul>
+      </div>
+      <div>
+        <h3>Lecture</h3>
+        <ul>
+          <li><a href="#/sommaire">Sommaire classique</a></li>
+          <li><a href="#/catalogue">Toutes les références</a></li>
+          <li><a href="#/sources">Bibliographie et sources</a></li>
+          <li><a href="#/rapport">Imprimer le rapport complet</a></li>
+          <li><a id="footer-pdf" href="documents/rapport-metro.pdf" target="_blank" rel="noopener">Rapport PDF</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>Mon espace</h3>
+        <ul>
+          <li><a href="#/panier">Mon panier</a></li>
+          <li><a href="#/favoris">Mes favoris</a></li>
+          <li><a href="#/caisse">Passage en caisse</a></li>
+          <li><button class="link-btn" id="reset-btn">Réinitialiser ma visite</button></li>
+        </ul>
+      </div>
+    </div>
+    <p class="footer__mention container" id="footer-mention"></p>
+  </footer>
+
+  <!-- Notifications -->
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="data.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
