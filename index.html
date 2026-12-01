@@ -4,7 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>METRO – Les ingrédients d'une marque forte</title>
-  <meta name="description" content="Tous les ingrédients pour construire une marque forte. Rapport de stratégie de marque sur METRO – projet pédagogique INSEEC BBA4.">
+  <meta name="description" content="Tous les ingrédients pour construire une marque forte. Parcours interactif autour d'un rapport de stratégie de marque sur METRO – projet pédagogique INSEEC BBA4, non affilié à METRO.">
   <meta name="theme-color" content="#003B70">
   <link rel="stylesheet" href="style.css">
 </head>
@@ -26,7 +26,7 @@
 
       <form class="search" id="search-form" role="search">
         <label for="search-input" class="sr-only">Rechercher une notion</label>
-        <input type="search" id="search-input" placeholder="Rechercher parmi les 33 références (ex. Kapferer, logo, SWOT…)" autocomplete="off">
+        <input type="search" id="search-input" placeholder="Rechercher parmi les 33 références (ex. Kapferer, logo, Bocuse, SWOT…)" autocomplete="off" aria-controls="search-suggest" aria-expanded="false">
         <button type="submit" class="search__btn" aria-label="Lancer la recherche" id="search-btn"></button>
         <div class="search__suggest" id="search-suggest" role="listbox" hidden></div>
       </form>
@@ -60,6 +60,9 @@
           <a class="tool-btn" href="#/rapport" title="Imprimer le rapport complet" aria-label="Imprimer le rapport complet">
             <span data-icon="print"></span><span>Imprimer</span>
           </a>
+          <a class="tool-btn js-pdf" href="documents/METRO_Catalogue_Marque.pdf" download title="Télécharger le rapport PDF original" aria-label="Télécharger le rapport PDF original">
+            <span data-icon="pdf"></span><span>PDF</span>
+          </a>
         </div>
       </div>
     </nav>
@@ -85,9 +88,10 @@
         <ul>
           <li><a href="#/sommaire">Sommaire classique</a></li>
           <li><a href="#/catalogue">Toutes les références</a></li>
-          <li><a href="#/sources">Bibliographie et sources</a></li>
+          <li><a href="#/sources">Service client : sources et crédits</a></li>
           <li><a href="#/rapport">Imprimer le rapport complet</a></li>
-          <li><a id="footer-pdf" href="documents/rapport-metro.pdf" target="_blank" rel="noopener">Rapport PDF</a></li>
+          <li><a class="js-pdf" href="documents/METRO_Catalogue_Marque.pdf" download>Télécharger le rapport PDF</a></li>
+          <li><a href="#/plan">Plan du magasin</a></li>
         </ul>
       </div>
       <div>
@@ -102,6 +106,12 @@
     </div>
     <p class="footer__mention container" id="footer-mention"></p>
   </footer>
+
+  <!-- Visionneuse d'images -->
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Image agrandie" hidden>
+    <button class="lightbox__close" id="lightbox-close" aria-label="Fermer l'image">×</button>
+    <figure><img id="lightbox-img" src="" alt=""><figcaption id="lightbox-cap"></figcaption></figure>
+  </div>
 
   <!-- Notifications -->
   <div class="toast" id="toast" role="status" aria-live="polite"></div>

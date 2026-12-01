@@ -1,0 +1,420 @@
+{
+  "projet": "METRO – Les ingrédients d'une marque forte (projet pédagogique INSEEC, non affilié à METRO)",
+  "document": {
+    "fichier": "documents/METRO_Catalogue_Marque.pdf",
+    "auteur": "Gaspard SEROUL",
+    "description": "Rapport original (41 pages)"
+  },
+  "bibliographie": [
+    {
+      "source": "METRO France – Nous connaître",
+      "utilisation": "Identité, valeurs et positionnement"
+    },
+    {
+      "source": "METRO – Histoire",
+      "utilisation": "Frise chronologique"
+    },
+    {
+      "source": "METRO – Marques propres",
+      "utilisation": "Architecture de marque"
+    },
+    {
+      "source": "METRO – Bocuse d'Or",
+      "utilisation": "Analyse médiatico-culturelle"
+    },
+    {
+      "source": "METRO – Engagement RSE",
+      "utilisation": "Responsabilité et codes émergents"
+    },
+    {
+      "source": "METRO – Engagé pour l'Avenir",
+      "utilisation": "Discours et engagements"
+    },
+    {
+      "source": "Jean-Noël Kapferer",
+      "utilisation": "Prisme d'identité"
+    },
+    {
+      "source": "Cours de Brand & Corporate Strategy, INSEEC",
+      "utilisation": "Méthodes et concepts"
+    },
+    {
+      "source": "Carnet de bord METRO",
+      "utilisation": "Exercices réalisés durant le semestre"
+    }
+  ],
+  "images": [
+    {
+      "fichier": "images/partie-1/1-1_carte-identite.jpg",
+      "section": "1.1 Carte d'identité de la marque",
+      "auteur": "Non précisé (fourni par l'auteur du rapport)",
+      "source": "Dossier METRO_Images_pour_Claude.zip – fichier d'origine : 1-1_carte-identite.jpg",
+      "lien": "",
+      "licence": "Non vérifiée",
+      "attribution": "À vérifier avant publication publique ; voir README, section Images."
+    },
+    {
+      "fichier": "images/partie-1/1-2_halle-ancienne.jpg",
+      "section": "1.2 Histoire et frise chronologique (couverture, carrousel)",
+      "auteur": "Non précisé (fourni par l'auteur du rapport)",
+      "source": "Dossier METRO_Images_pour_Claude.zip – fichier d'origine : 1-2_histoire_02.jpg",
+      "lien": "",
+      "licence": "Non vérifiée",
+      "attribution": "À vérifier avant publication publique ; voir README, section Images."
+    },
+    {
+      "fichier": "images/partie-1/1-2_halle-rayonnages.jpg",
+      "section": "1.2 Frise (étape « Aujourd'hui »), 2.1 levier visuel",
+      "auteur": "Non précisé (fourni par l'auteur du rapport)",
+      "source": "Dossier METRO_Images_pour_Claude.zip – fichier d'origine : 1-2_histoire_01.jpg",
+      "lien": "",
+      "licence": "Non vérifiée",
+      "attribution": "À vérifier avant publication publique ; voir README, section Images."
+    },
+    {
+      "fichier": "images/partie-1/1-3_couverture.jpg",
+      "section": "1.3 Histoire phare et mythe fondateur",
+      "auteur": "Non précisé (fourni par l'auteur du rapport)",
+      "source": "Dossier METRO_Images_pour_Claude.zip – fichier d'origine : 1-3_couverture.jpg",
+      "lien": "",
+      "licence": "Non vérifiée",
+      "attribution": "À vérifier avant publication publique ; voir README, section Images."
+    },
+    {
+      "fichier": "images/partie-1/1-4_couverture.jpg",
+      "section": "1.4 ADN de la marque",
+      "auteur": "Non précisé (fourni par l'auteur du rapport)",
+      "source": "Dossier METRO_Images_pour_Claude.zip – fichier d'origine : 1-4_couverture.jpg",
+      "lien": "",
+      "licence": "Non vérifiée",
+      "attribution": "À vérifier avant publication publique ; voir README, section Images."
+    },
+    {
+      "fichier": "images/partie-1/1-5_couverture.svg",
+      "section": "Fiche 1.5",
+      "auteur": "Illustration originale créée pour le site",
+      "source": "Création originale (SVG)",
+      "lien": "",
+      "licence": "Libre d'utilisation dans le cadre du projet",
+      "attribution": "Aucune"
+    },
+    {
+      "fichier": "images/partie-1/1-6_couverture.jpg",
+      "section": "1.6 Prisme d'identité de Kapferer",
+      "auteur": "Non précisé (fourni par l'auteur du rapport)",
+      "source": "Dossier METRO_Images_pour_Claude.zip – fichier d'origine : 1-6_couverture.png (converti en JPG)",
+      "lien": "",
+      "licence": "Non vérifiée",
+      "attribution": "À vérifier avant publication publique ; voir README, section Images."
+    },
+    {
+      "fichier": "images/partie-1/1-7_couverture.svg",
+      "section": "Fiche 1.7",
+      "auteur": "Illustration originale créée pour le site",
+      "source": "Création originale (SVG)",
+      "lien": "",
+      "licence": "Libre d'utilisation dans le cadre du projet",
+      "attribution": "Aucune"
+    },
+    {
+      "fichier": "images/partie-1/1-8_couverture.svg",
+      "section": "Fiche 1.8",
+      "auteur": "Illustration originale créée pour le site",
+      "source": "Création originale (SVG)",
+      "lien": "",
+      "licence": "Libre d'utilisation dans le cadre du projet",
+      "attribution": "Aucune"
+    },
+    {
+      "fichier": "images/partie-1/1-9_couverture.svg",
+      "section": "Fiche 1.9",
+      "auteur": "Illustration originale créée pour le site",
+      "source": "Création originale (SVG)",
+      "lien": "",
+      "licence": "Libre d'utilisation dans le cadre du projet",
+      "attribution": "Aucune"
+    },
+    {
+      "fichier": "images/partie-2/2-10_couverture.svg",
+      "section": "Fiche 2.10",
+      "auteur": "Illustration originale créée pour le site",
+      "source": "Création originale (SVG)",
+      "lien": "",
+      "licence": "Libre d'utilisation dans le cadre du projet",
+      "attribution": "Aucune"
+    },
+    {
+      "fichier": "images/partie-2/2-11_couverture.jpg",
+      "section": "2.11 Résultats et choix stratégiques",
+      "auteur": "Non précisé (fourni par l'auteur du rapport)",
+      "source": "Dossier METRO_Images_pour_Claude.zip – fichier d'origine : 2-11_couverture.jpg",
+      "lien": "",
+      "licence": "Non vérifiée",
+      "attribution": "À vérifier avant publication publique ; voir README, section Images."
+    },
+    {
+      "fichier": "images/partie-2/2-1_couverture.jpg",
+      "section": "2.1 Les cinq leviers",
+      "auteur": "Non précisé (fourni par l'auteur du rapport)",
+      "source": "Dossier METRO_Images_pour_Claude.zip – fichier d'origine : 2-1_couverture.jpg",
+      "lien": "",
+      "licence": "Non vérifiée",
+      "attribution": "À vérifier avant publication publique ; voir README, section Images."
+    },
+    {
+      "fichier": "images/partie-2/2-2_couverture.jpg",
+      "section": "2.2 Les trois âges des codes",
+      "auteur": "Non précisé (fourni par l'auteur du rapport)",
+      "source": "Dossier METRO_Images_pour_Claude.zip – fichier d'origine : 2-2_couverture.jpg",
+      "lien": "",
+      "licence": "Non vérifiée",
+      "attribution": "À vérifier avant publication publique ; voir README, section Images."
+    },
+    {
+      "fichier": "images/partie-2/2-3_couverture.jpg",
+      "section": "2.3 Codes suivis, détournés et en rupture",
+      "auteur": "Non précisé (fourni par l'auteur du rapport)",
+      "source": "Dossier METRO_Images_pour_Claude.zip – fichier d'origine : 2-3_couverture.jpg",
+      "lien": "",
+      "licence": "Non vérifiée",
+      "attribution": "À vérifier avant publication publique ; voir README, section Images."
+    },
+    {
+      "fichier": "images/partie-2/2-4_couverture.svg",
+      "section": "Fiche 2.4",
+      "auteur": "Illustration originale créée pour le site",
+      "source": "Création originale (SVG)",
+      "lien": "",
+      "licence": "Libre d'utilisation dans le cadre du projet",
+      "attribution": "Aucune"
+    },
+    {
+      "fichier": "images/partie-2/2-5_couverture.svg",
+      "section": "Fiche 2.5",
+      "auteur": "Illustration originale créée pour le site",
+      "source": "Création originale (SVG)",
+      "lien": "",
+      "licence": "Libre d'utilisation dans le cadre du projet",
+      "attribution": "Aucune"
+    },
+    {
+      "fichier": "images/partie-2/2-6_couverture.svg",
+      "section": "Fiche 2.6",
+      "auteur": "Illustration originale créée pour le site",
+      "source": "Création originale (SVG)",
+      "lien": "",
+      "licence": "Libre d'utilisation dans le cadre du projet",
+      "attribution": "Aucune"
+    },
+    {
+      "fichier": "images/partie-2/2-7_couverture.svg",
+      "section": "Fiche 2.7",
+      "auteur": "Illustration originale créée pour le site",
+      "source": "Création originale (SVG)",
+      "lien": "",
+      "licence": "Libre d'utilisation dans le cadre du projet",
+      "attribution": "Aucune"
+    },
+    {
+      "fichier": "images/partie-2/2-8_couverture.svg",
+      "section": "Fiche 2.8",
+      "auteur": "Illustration originale créée pour le site",
+      "source": "Création originale (SVG)",
+      "lien": "",
+      "licence": "Libre d'utilisation dans le cadre du projet",
+      "attribution": "Aucune"
+    },
+    {
+      "fichier": "images/partie-2/2-9_couverture.svg",
+      "section": "Fiche 2.9",
+      "auteur": "Illustration originale créée pour le site",
+      "source": "Création originale (SVG)",
+      "lien": "",
+      "licence": "Libre d'utilisation dans le cadre du projet",
+      "attribution": "Aucune"
+    },
+    {
+      "fichier": "images/partie-3/3-10_couverture.svg",
+      "section": "Fiche 3.10",
+      "auteur": "Illustration originale créée pour le site",
+      "source": "Création originale (SVG)",
+      "lien": "",
+      "licence": "Libre d'utilisation dans le cadre du projet",
+      "attribution": "Aucune"
+    },
+    {
+      "fichier": "images/partie-3/3-1_couverture.svg",
+      "section": "Fiche 3.1",
+      "auteur": "Illustration originale créée pour le site",
+      "source": "Création originale (SVG)",
+      "lien": "",
+      "licence": "Libre d'utilisation dans le cadre du projet",
+      "attribution": "Aucune"
+    },
+    {
+      "fichier": "images/partie-3/3-2_couverture.svg",
+      "section": "Fiche 3.2",
+      "auteur": "Illustration originale créée pour le site",
+      "source": "Création originale (SVG)",
+      "lien": "",
+      "licence": "Libre d'utilisation dans le cadre du projet",
+      "attribution": "Aucune"
+    },
+    {
+      "fichier": "images/partie-3/3-3_couverture.svg",
+      "section": "Fiche 3.3",
+      "auteur": "Illustration originale créée pour le site",
+      "source": "Création originale (SVG)",
+      "lien": "",
+      "licence": "Libre d'utilisation dans le cadre du projet",
+      "attribution": "Aucune"
+    },
+    {
+      "fichier": "images/partie-3/3-4_couverture.svg",
+      "section": "Fiche 3.4",
+      "auteur": "Illustration originale créée pour le site",
+      "source": "Création originale (SVG)",
+      "lien": "",
+      "licence": "Libre d'utilisation dans le cadre du projet",
+      "attribution": "Aucune"
+    },
+    {
+      "fichier": "images/partie-3/3-5_couverture.svg",
+      "section": "Fiche 3.5",
+      "auteur": "Illustration originale créée pour le site",
+      "source": "Création originale (SVG)",
+      "lien": "",
+      "licence": "Libre d'utilisation dans le cadre du projet",
+      "attribution": "Aucune"
+    },
+    {
+      "fichier": "images/partie-3/3-6_couverture.svg",
+      "section": "Fiche 3.6",
+      "auteur": "Illustration originale créée pour le site",
+      "source": "Création originale (SVG)",
+      "lien": "",
+      "licence": "Libre d'utilisation dans le cadre du projet",
+      "attribution": "Aucune"
+    },
+    {
+      "fichier": "images/partie-3/3-7_couverture.svg",
+      "section": "Fiche 3.7",
+      "auteur": "Illustration originale créée pour le site",
+      "source": "Création originale (SVG)",
+      "lien": "",
+      "licence": "Libre d'utilisation dans le cadre du projet",
+      "attribution": "Aucune"
+    },
+    {
+      "fichier": "images/partie-3/3-8_couverture.svg",
+      "section": "Fiche 3.8",
+      "auteur": "Illustration originale créée pour le site",
+      "source": "Création originale (SVG)",
+      "lien": "",
+      "licence": "Libre d'utilisation dans le cadre du projet",
+      "attribution": "Aucune"
+    },
+    {
+      "fichier": "images/partie-3/3-9_couverture.svg",
+      "section": "Fiche 3.9",
+      "auteur": "Illustration originale créée pour le site",
+      "source": "Création originale (SVG)",
+      "lien": "",
+      "licence": "Libre d'utilisation dans le cadre du projet",
+      "attribution": "Aucune"
+    },
+    {
+      "fichier": "images/partie-4/4-1_couverture.svg",
+      "section": "Fiche 4.1",
+      "auteur": "Illustration originale créée pour le site",
+      "source": "Création originale (SVG)",
+      "lien": "",
+      "licence": "Libre d'utilisation dans le cadre du projet",
+      "attribution": "Aucune"
+    },
+    {
+      "fichier": "images/partie-4/4-2_couverture.svg",
+      "section": "Fiche 4.2",
+      "auteur": "Illustration originale créée pour le site",
+      "source": "Création originale (SVG)",
+      "lien": "",
+      "licence": "Libre d'utilisation dans le cadre du projet",
+      "attribution": "Aucune"
+    },
+    {
+      "fichier": "images/partie-4/4-3_parcours-client-cedevita.jpg",
+      "section": "4.3 Enseignements et application à Alderia Distribution",
+      "auteur": "Non précisé (fourni par l'auteur du rapport)",
+      "source": "Dossier METRO_Images_pour_Claude.zip – fichier d'origine : 1-7_couverture.jpg (renommé : le visuel représente le parcours client Cedevita, pas le persona 1.7) ; texte corrigé dans l'illustration : « Adéria » remplacé par « Alderia » (logo, titre, encadré « Site web », ligne « Gains pour Alderia Distribution »)",
+      "lien": "",
+      "licence": "Non vérifiée",
+      "attribution": "À vérifier avant publication publique ; voir README, section Images."
+    },
+    {
+      "fichier": "images/site/accueil-banniere.jpg",
+      "section": "Accueil – bannière principale (recadrage)",
+      "auteur": "Non précisé (fourni par l'auteur du rapport)",
+      "source": "Dossier METRO_Images_pour_Claude.zip – fichier d'origine : 1-2_histoire_01.jpg",
+      "lien": "",
+      "licence": "Non vérifiée",
+      "attribution": "À vérifier avant publication publique ; voir README, section Images."
+    },
+    {
+      "fichier": "images/site/rayon-1_couverture.svg",
+      "section": "Panneau de rayon 1",
+      "auteur": "Illustration originale créée pour le site",
+      "source": "Création originale (SVG)",
+      "lien": "",
+      "licence": "Libre d'utilisation dans le cadre du projet",
+      "attribution": "Aucune"
+    },
+    {
+      "fichier": "images/site/rayon-2_couverture.svg",
+      "section": "Panneau de rayon 2",
+      "auteur": "Illustration originale créée pour le site",
+      "source": "Création originale (SVG)",
+      "lien": "",
+      "licence": "Libre d'utilisation dans le cadre du projet",
+      "attribution": "Aucune"
+    },
+    {
+      "fichier": "images/site/rayon-3_couverture.svg",
+      "section": "Panneau de rayon 3",
+      "auteur": "Illustration originale créée pour le site",
+      "source": "Création originale (SVG)",
+      "lien": "",
+      "licence": "Libre d'utilisation dans le cadre du projet",
+      "attribution": "Aucune"
+    },
+    {
+      "fichier": "images/site/rayon-4_couverture.svg",
+      "section": "Panneau de rayon 4",
+      "auteur": "Illustration originale créée pour le site",
+      "source": "Création originale (SVG)",
+      "lien": "",
+      "licence": "Libre d'utilisation dans le cadre du projet",
+      "attribution": "Aucune"
+    }
+  ],
+  "references_non_telechargees": [
+    {
+      "fichier_prevu": "images/partie-2/2-4_logo.svg",
+      "source": "https://commons.wikimedia.org/wiki/File:Logo_METRO.svg",
+      "licence_indiquee": "Domaine public selon Commons ; marque protégée",
+      "statut": "Non téléchargée : accès à Wikimedia bloqué depuis l'environnement de travail. Remplacée par une reconstitution schématique en CSS, signalée comme non officielle."
+    },
+    {
+      "fichier_prevu": "images/partie-1/1-2_2009_berlin.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Metro-Filiale_Berlin-Pankow_%282009%29.jpg",
+      "auteur": "Iotatau",
+      "licence_indiquee": "CC BY-SA 3.0",
+      "statut": "Non téléchargée (accès bloqué). Si vous l'ajoutez, ne pas la présenter comme une photo de 1964 ; créditer « Iotatau, CC BY-SA 3.0, via Wikimedia Commons »."
+    },
+    {
+      "fichier_prevu": "images/partie-3/3-1_paul-bocuse.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Paul_Bocuse.jpg",
+      "licence_indiquee": "CC BY-SA 3.0",
+      "statut": "Non téléchargée (accès bloqué). Auteur à relever sur la page Commons."
+    }
+  ]
+}

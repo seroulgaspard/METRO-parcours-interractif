@@ -1,98 +1,71 @@
 # METRO – Les ingrédients d'une marque forte
 
-> Tous les ingrédients pour construire une marque forte. Édition spéciale 2026.
-> Rapport de **Gaspard SEROUL**, INSEEC BBA4 – Entrepreneuriat (cours *Brand & Corporate Strategy*).
+Site interactif tiré du rapport *METRO – Les ingrédients d'une marque forte* (Gaspard SEROUL, INSEEC BBA4, cours Brand & Corporate Strategy).
+Le rapport est présenté comme un magasin METRO : 4 rayons et 33 fiches-produits, un panier, des favoris, un plan du magasin et une caisse qui imprime un ticket de lecture.
 
-Site web interactif qui présente un rapport de stratégie de marque sous la forme d'un catalogue marchand inspiré de METRO. Le visiteur joue le rôle d'un client professionnel : il parcourt 4 rayons et 33 fiches produits, et remplit un **panier de connaissances**. Le « prix » de chaque fiche est son temps de lecture, et le total en caisse est toujours de 0,00 €.
+Projet pédagogique. Ce site n'est ni affilié à METRO ni approuvé par METRO.
 
-*Projet pédagogique, non affilié à METRO.*
-
----
-
-## 1. Structure du projet
+## Structure
 
 ```
-metro-strategie-marque/
-├── index.html          Structure de la page (à la racine, obligatoire pour GitHub Pages)
-├── style.css           Charte graphique METRO (bleu #003B70, jaune #FFDF00)
-├── script.js           Toutes les interactions (aucune dépendance)
-├── data.js             TOUT le contenu du rapport : c'est le seul fichier à remplir
-├── README.md           Ce fichier
-├── .nojekyll           Indique à GitHub Pages de servir les fichiers tels quels
-├── images/
-│   ├── accueil/        hero.jpg (grande photo du bandeau d'accueil)
-│   ├── partie-1/       Rayon 1 : rayon.jpg, 1-1.jpg … 1-9.jpg, frise-1.jpg … frise-5.jpg
-│   ├── partie-2/       Rayon 2 : rayon.jpg, 2-1.jpg … 2-11.jpg, logo-metro.png
-│   ├── partie-3/       Rayon 3 : rayon.jpg, 3-1.jpg … 3-10.jpg
-│   └── partie-4/       Rayon 4 : rayon.jpg, 4-1.jpg … 4-3.jpg
-└── documents/
-    └── rapport-metro.pdf   Votre rapport au format PDF
+index.html              page unique (le site navigue avec des ancres #/…)
+style.css               design METRO, responsive, impression
+script.js               navigation, modules interactifs, panier, favoris, progression
+data.js                 tout le contenu du rapport (texte intégral, 33 fiches)
+sources.json            crédits et licences de toutes les images
+.nojekyll               désactive Jekyll sur GitHub Pages
+documents/METRO_Catalogue_Marque.pdf
+images/site/            bannière d'accueil, enseignes des rayons
+images/partie-1 … partie-4/   visuels des fiches
 ```
 
-HTML5, CSS3 et JavaScript natif uniquement. Il n'y a ni React, ni npm, ni compilation, ni serveur, ni base de données, et tous les chemins sont relatifs.
+Aucun framework, aucune compilation, aucun serveur : HTML, CSS, JavaScript et SVG natifs. Les données de visite (panier, favoris, fiches lues ou consultées) restent dans le `localStorage` du navigateur. Aucune donnée personnelle n'est collectée.
 
-## 2. Publier sur GitHub Pages
+## Mise en ligne sur le dépôt existant
 
-1. Créez un dépôt public nommé **`metro-strategie-marque`** sur GitHub.
-2. Cliquez sur **Add file → Upload files** et glissez **le contenu** du dossier : `index.html` doit se trouver à la racine du dépôt, pas dans un sous-dossier. Le fichier `.nojekyll` est caché sur certains ordinateurs ; il est facultatif.
-3. Cliquez sur **Commit changes**.
-4. Allez dans **Settings → Pages**. Dans *Build and deployment*, choisissez **Source : Deploy from a branch**, **Branch : main**, dossier **/ (root)**, puis cliquez sur **Save**.
-5. Après une à deux minutes, le site est en ligne à l'adresse
-   `https://VOTRE-NOM-UTILISATEUR.github.io/metro-strategie-marque/`
+1. Ouvrir https://github.com/seroulgaspard/METRO-parcours-interactif.
+2. Décompresser le ZIP. Son contenu (index.html, style.css, etc.) doit se trouver **à la racine** du dépôt, pas dans un sous-dossier.
+3. *Add file → Upload files*, glisser tout le contenu du dossier décompressé (dossiers `images` et `documents` compris), puis *Commit changes*. Les fichiers existants du même nom sont remplacés. Supprimer à la main les anciens fichiers devenus inutiles s'il y en a (par exemple un ancien `documents/rapport-metro.pdf`).
+4. Vérifier que `.nojekyll` a bien été envoyé. Les fichiers commençant par un point sont parfois masqués par le système : au besoin, créer sur GitHub un fichier vide nommé `.nojekyll` via *Add file → Create new file*.
+5. *Settings → Pages* : Source « Deploy from a branch », branche `main`, dossier `/ (root)`.
+6. Après une ou deux minutes, le site est à l'adresse https://seroulgaspard.github.io/METRO-parcours-interactif/
 
-Pour l'essayer en local, il suffit d'ouvrir `index.html` d'un double-clic dans votre navigateur.
+L'adresse reste la même : rien dans le code ne dépend du nom du dépôt, tous les chemins sont relatifs.
 
-## 3. Intégrer le contenu du rapport
+Pour tester en local : ouvrir `index.html` dans un navigateur. Tout fonctionne, sauf la liste des crédits de la page « Service client », qui lit `sources.json` et nécessite un serveur (GitHub Pages, ou `python3 -m http.server` dans le dossier).
 
-Ouvrez `data.js` dans un éditeur de texte (VS Code, Bloc-notes…). Chaque texte entre `[crochets]` est un emplacement à remplacer par votre texte.
+## Modifier le contenu
 
-- **Introduction et conclusion** : `introduction.contenu` et `conclusion.contenu`.
-- **Les 33 fiches** : le tableau `fiches`. Chaque fiche contient :
-  - `description` : la courte phrase affichée sur la carte produit ;
-  - `contenu` : le texte intégral de la sous-partie, avec un paragraphe par ligne ;
-  - `sources` : les sources citées dans la sous-partie ;
-  - `lecture` : laissez `null` pour un calcul automatique (200 mots par minute) ;
-  - `miseEnAvant: true` place la fiche dans la « Sélection de la semaine » de l'accueil.
-- **Intertitres, listes, tableaux, schémas et citations** : écrivez-les dans `contenu` comme blocs (le mode d'emploi se trouve en haut de `data.js`). Exemple de tableau :
-  ```js
-  { type: "tableau", titre: "Tableau 3 – …", entetes: ["Critère", "METRO"], lignes: [["…", "…"]], source: "…" }
-  ```
-- **Modules interactifs** : `frise` (1.2), `adn` (1.4), `kapferer` (1.6), `positionnement` (1.8), `logo` (2.4), `comparateur` (2.8, 3.2, 3.8) et `swot` (4.1), en bas de `data.js`.
-- **Bibliographie générale** : `bibliographie`.
+Tout le texte est dans `data.js`, objet `SITE_DATA` :
 
-> Attention aux guillemets : si votre texte contient `"`, écrivez `\"` ou utilisez les guillemets français « ». Si le site s'affiche vide après une modification, il manque probablement une virgule ou un guillemet dans `data.js`.
+- `meta` : titre, auteur, formation, chemin du PDF ;
+- `introduction`, `conclusion`, `bibliographie`, `remerciement` ;
+- `rayons` : les 4 parties et leur introduction ;
+- `fiches` : les 33 fiches. Chaque fiche a `ref`, `rayon`, `titre`, `description`, `image`, `contenu` et `sources`.
 
-## 4. Ajouter les images
+Le champ `contenu` est une liste de blocs :
 
-Déposez vos images dans `images/partie-X/` en reprenant les noms indiqués ci-dessus (`1-1.jpg` pour la fiche 1.1, etc.). Tant qu'une image manque, le site affiche à sa place un cadre **« Image à ajouter »** qui indique le chemin attendu. Vous pouvez aussi modifier le champ `image` d'une fiche dans `data.js` pour utiliser un autre nom de fichier.
-
-Les noms de fichiers sont sensibles à la casse sur GitHub Pages : `Photo.JPG` et `photo.jpg` sont deux fichiers différents.
-
-## 5. Fonctionnalités
-
-| Fonction | Où |
+| Bloc | Rendu |
 |---|---|
-| Barre de recherche (avec suggestions) parmi les 33 fiches | En-tête |
-| Panier de connaissances (ajout, retrait, animation, temps total) | Cartes, fiches, page Panier |
-| Favoris | Cœur sur chaque carte et fiche |
-| Progression de lecture (« Marquer comme lue », reprise de lecture) | Fiches, accueil, sommaire |
-| Filtres par rayon et par statut (lues, non lues, favoris, panier, interactives) et tri | Rayons, catalogue |
-| Plan interactif du magasin | Accueil, menu « Plan du magasin » |
-| Frise chronologique, ADN à 6 piliers, prisme de Kapferer, carte de positionnement, logo à zones cliquables, comparateur de concepts, SWOT interactive | Fiches 1.2, 1.4, 1.6, 1.8, 2.4, 2.8, 3.2, 3.8, 4.1 |
-| Fiche précédente / suivante | Bas de chaque fiche |
-| Sommaire académique | Menu « Sommaire » |
-| Bibliographie et sources | Pied de page, sommaire |
-| Mode lecture sans distraction | Bouton « œil » du menu |
-| Impression du rapport complet | Bouton « imprimante » du menu |
-| Passage en caisse : ticket imprimable, statistiques, conclusion, remerciement | Menu « Passage en caisse » |
-| Interface responsive (ordinateur, tablette, smartphone) et navigation au clavier | Partout |
+| `"texte"` | paragraphe |
+| `{ t: "h", x: "…" }` | intertitre |
+| `{ t: "quote", x: "…" }` | citation |
+| `{ t: "box", x: "…" }` / `{ t: "note", x: "…" }` | encadré, note ou avertissement méthodologique |
+| `{ t: "list", items: […] }` | liste |
+| `{ t: "table", head: […], rows: [[…]] }` | tableau |
+| `{ t: "img", src, alt, cap, credit }` | image avec légende, agrandissable |
+| `{ t: "carousel", items: [ {src, alt, cap} ] }` | carrousel |
+| `{ t: "mod", m: "kapferer", … }` | module interactif (frise, ring, tabs, kapferer, persona, swot…) |
 
-Le panier, les favoris, la progression et le mode lecture sont enregistrés dans le **localStorage** du navigateur. Aucune donnée personnelle n'est collectée ni envoyée. Le lien « Réinitialiser ma visite » du pied de page efface tout.
+Chaque module interactif a aussi une version texte complète (bouton « Afficher tout le contenu en texte »), utilisée pour l'impression et la page « Rapport complet ».
 
-## 6. Personnaliser le design
+## Images
 
-Les couleurs se trouvent au début de `style.css` (variables `--blue` et `--yellow`). Les bandeaux promotionnels, le slogan et la mention légale se modifient dans `data.js` (`bandeaux` et `meta`).
+Convention de nommage : `images/partie-N/N-M_description.jpg` (par exemple `images/partie-2/2-4_couverture.jpg`).
+Pour remplacer un visuel, garder le même nom de fichier, ou changer le champ `image` de la fiche dans `data.js`. Si une image est introuvable, le site affiche un visuel neutre METRO au lieu d'un bloc vide.
 
----
+Chaque image est créditée dans `sources.json`. Les images fournies par l'auteur ont une licence **non vérifiée** : avant toute diffusion publique, vérifier que leur réutilisation est autorisée. Les SVG sont des schémas originaux créés pour le site. Aucune photo n'est présentée comme une archive historique, une halle METRO identifiée ou une preuve de partenariat.
 
-*Projet pédagogique réalisé dans le cadre du cours Brand & Corporate Strategy (INSEEC). Ce site n'est ni affilié à METRO, ni approuvé par METRO. Les marques citées appartiennent à leurs propriétaires respectifs.*
+## Fonctionnalités
+
+Accueil avec introduction et problématique, 4 rayons filtrables et triables (référence, temps de lecture), catalogue avec recherche dans le texte intégral, 33 fiches détaillées, 31 modules interactifs, panier, favoris, fiches lues et consultées, progression sauvegardée, plan du magasin (accueil, rayons, service client, caisses), passage en caisse avec ticket imprimable, sommaire académique, bibliographie et crédits, mode lecture, impression du rapport complet, téléchargement du PDF, navigation au clavier, responsive mobile.
